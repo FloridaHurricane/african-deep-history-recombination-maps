@@ -1,5 +1,7 @@
 # Shifting recombination maps reopen deep African origins
 
+**Zenodo DOI (v2.0):** [10.5281/zenodo.25758557](https://doi.org/10.5281/zenodo.25758557)  
+
 **Author:** R. Taylor (Independent Researcher)  
 **ORCID:** [0009-0008-3130-7327](https://orcid.org/0009-0008-3130-7327)  
 **Date:** December 2026  
