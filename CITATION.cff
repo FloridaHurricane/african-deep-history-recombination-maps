@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite it as below."
-title: "Recombination maps tip the balance between competing models of deep African history"
+title: "Shifting recombination maps reopen deep African origins"
 type: software
 authors:
   - family-names: Taylor
     given-names: R.
     affiliation: Independent Researcher
     orcid: "https://orcid.org/0009-0008-3130-7327"
-version: "1.0"
-date-released: "2026-12-28"
+version: "2.0"
+date-released: "2026-12-29"
 repository-code: "https://github.com/FloridaHurricane/african-deep-history-recombination-maps"
 url: "https://github.com/FloridaHurricane/african-deep-history-recombination-maps"
 license:
@@ -20,5 +20,24 @@ keywords:
   - African ancestry
   - deeply diverged haplotypes
   - recombination maps
-  - ascertainment bias
+  - linked selection
+  - Neanderthals
   - demographic inference
+preferred-citation:
+  type: unpublished
+  title: "Shifting recombination maps reopen deep African origins"
+  authors:
+    - family-names: Taylor
+      given-names: R.
+      affiliation: Independent Researcher
+      orcid: "https://orcid.org/0009-0008-3130-7327"
+  year: 2026
+  notes: Preprint
+references:
+  - type: unpublished
+    title: "Recombination maps tip the balance between competing models of deep African history"
+    authors:
+      - family-names: Taylor
+        given-names: R.
+    year: 2026
+    doi: "10.5281/zenodo.25739593"

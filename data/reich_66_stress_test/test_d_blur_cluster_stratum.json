@@ -1,0 +1,436 @@
+{
+ "n_boot": 200,
+ "unit": "20 Mb replicate within cell",
+ "weighting": "cluster-locus stratum: each of the 25 grid cells weighted by its count of the 141 cluster loci (reich_strata), identical to the true-tree cluster-stratum profile",
+ "blur": "15% log-normal node-age blur (log-scale SD 0.15) plus two-mutation filter (fwd_b15_mut), as in the genome-wide blurred column",
+ "source": "test_d_raw.json (preserved Test D output; no new simulation)",
+ "cluster_loci_in_grid": 141,
+ "cell26": [
+  {
+   "name": "reich_loci_frozen",
+   "r": 0.08125,
+   "B": 0.61,
+   "weight": 0,
+   "reich_loci": 0
+  }
+ ],
+ "runtime_s": 1.6,
+ "scenarios": {
+  "Z_single_T610": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.012730937041960658,
+    "lo95": 0.0008183928161424863,
+    "hi95": 0.06383950754919157
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 71.0,
+    "lo95": 2.0,
+    "hi95": 142.22500000000005
+   },
+   "truetree_cluster_stratum_n_loci": 257,
+   "truetree_cluster_stratum_loci_covered": 127,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.41746128708821706,
+    "lo95": 0.34670972755556845,
+    "hi95": 0.4813523588409488
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 36.0,
+    "lo95": 11.0,
+    "hi95": 81.0
+   },
+   "blur15mut_cluster_stratum_n_loci": 1599,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "Z_single_T610_SA4": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.01912772019154998,
+    "lo95": 0.0041322867814598836,
+    "hi95": 0.05276862431387875
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 126.0,
+    "lo95": 68.975,
+    "hi95": 140.0
+   },
+   "truetree_cluster_stratum_n_loci": 281,
+   "truetree_cluster_stratum_loci_covered": 141,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.3897355807831282,
+    "lo95": 0.31976035226130656,
+    "hi95": 0.4699728490796684
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 60.0,
+    "lo95": 18.925,
+    "hi95": 87.0
+   },
+   "blur15mut_cluster_stratum_n_loci": 2150,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "Z_single_T610_steepB": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.020888331998099273,
+    "lo95": 0.004060763772420069,
+    "hi95": 0.05878924852988058
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 59.0,
+    "lo95": 59.0,
+    "hi95": 187.10000000000002
+   },
+   "truetree_cluster_stratum_n_loci": 356,
+   "truetree_cluster_stratum_loci_covered": 141,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.1983740668083631,
+    "lo95": 0.16380518549921574,
+    "hi95": 0.25137421663034754
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 181.0,
+    "lo95": 130.0,
+    "hi95": 242.025
+   },
+   "blur15mut_cluster_stratum_n_loci": 1901,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "P_single_T650_afr2": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.7197345709804113,
+    "lo95": 0.5180245519561051,
+    "hi95": 0.8107188418153481
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 0.0
+   },
+   "truetree_cluster_stratum_n_loci": 315,
+   "truetree_cluster_stratum_loci_covered": 70,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.3046707926640291,
+    "lo95": 0.24921953081943193,
+    "hi95": 0.363400285539759
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 84.0,
+    "lo95": 51.975,
+    "hi95": 123.0
+   },
+   "blur15mut_cluster_stratum_n_loci": 1428,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "P_single_T650_afr4": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.6823118654050655,
+    "lo95": 0.37656241436727106,
+    "hi95": 0.8880914320897634
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 23.0
+   },
+   "truetree_cluster_stratum_n_loci": 615,
+   "truetree_cluster_stratum_loci_covered": 141,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.38228511607249355,
+    "lo95": 0.3210160067211871,
+    "hi95": 0.44196387392316355
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 56.0,
+    "lo95": 12.0,
+    "hi95": 87.05000000000001
+   },
+   "blur15mut_cluster_stratum_n_loci": 1763,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "P_single_T650_afr8": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.6913846759283799,
+    "lo95": 0.5142472654206378,
+    "hi95": 0.8960060631096729
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 0.0
+   },
+   "truetree_cluster_stratum_n_loci": 957,
+   "truetree_cluster_stratum_loci_covered": 141,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.6042165883110965,
+    "lo95": 0.5252168383260887,
+    "hi95": 0.6653716387971138
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 0.0
+   },
+   "blur15mut_cluster_stratum_n_loci": 2147,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "P_single_T650_afr4_steepB": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.6167389308097275,
+    "lo95": 0.5864313933895761,
+    "hi95": 0.7158097393797702
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 0.0
+   },
+   "truetree_cluster_stratum_n_loci": 951,
+   "truetree_cluster_stratum_loci_covered": 141,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.41687180614066,
+    "lo95": 0.23864129296536507,
+    "hi95": 0.597303202593727
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 60.0,
+    "lo95": 0.0,
+    "hi95": 245.0
+   },
+   "blur15mut_cluster_stratum_n_loci": 2258,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "P_single_T690_afr4": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.851844132247033,
+    "lo95": 0.7733640672520424,
+    "hi95": 0.9242192034120162
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 0.0
+   },
+   "truetree_cluster_stratum_n_loci": 522,
+   "truetree_cluster_stratum_loci_covered": 141,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.5689222711031277,
+    "lo95": 0.3674732903196161,
+    "hi95": 0.6647117623242688
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 81.0
+   },
+   "blur15mut_cluster_stratum_n_loci": 1309,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "P_8020_T650_A4": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.6276899509803922,
+    "lo95": 0.49931176961152396,
+    "hi95": 0.8915124875821716
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 3.0
+   },
+   "truetree_cluster_stratum_n_loci": 239,
+   "truetree_cluster_stratum_loci_covered": 136,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.45249415835331885,
+    "lo95": 0.2835413466554569,
+    "hi95": 0.5519935538491051
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 39.0,
+    "lo95": 0.0,
+    "hi95": 164.0
+   },
+   "blur15mut_cluster_stratum_n_loci": 767,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "P_sister350_T650_4": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.7849077629031269,
+    "lo95": 0.6272220021264114,
+    "hi95": 0.8809064940542659
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 0.0
+   },
+   "truetree_cluster_stratum_n_loci": 426,
+   "truetree_cluster_stratum_loci_covered": 72,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.39778059371434576,
+    "lo95": 0.322334360145071,
+    "hi95": 0.5189493144714814
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 28.0,
+    "lo95": 0.0,
+    "hi95": 87.0
+   },
+   "blur15mut_cluster_stratum_n_loci": 1654,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "P_sister400_T650_4": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.5398927987157955,
+    "lo95": 0.24308993456498781,
+    "hi95": 0.6684718329685729
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 184.0
+   },
+   "truetree_cluster_stratum_n_loci": 358,
+   "truetree_cluster_stratum_loci_covered": 141,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.49522350182107167,
+    "lo95": 0.4111321530764677,
+    "hi95": 0.5930949134094733
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 3.0,
+    "lo95": 0.0,
+    "hi95": 35.150000000000034
+   },
+   "blur15mut_cluster_stratum_n_loci": 1513,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "P_sister450_T650_4": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.41370431974857436,
+    "lo95": 0.20996701442850202,
+    "hi95": 0.7549996790255872
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 13.0,
+    "lo95": 0.0,
+    "hi95": 124.0
+   },
+   "truetree_cluster_stratum_n_loci": 358,
+   "truetree_cluster_stratum_loci_covered": 140,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.42100789839089303,
+    "lo95": 0.3550724835571184,
+    "hi95": 0.46874773807083164
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 56.0,
+    "lo95": 24.0,
+    "hi95": 97.0
+   },
+   "blur15mut_cluster_stratum_n_loci": 1527,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "P_sister500_T650_4": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.32973672268361515,
+    "lo95": 0.09213982575092686,
+    "hi95": 0.41603147964239506
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 29.0,
+    "lo95": 14.0,
+    "hi95": 44.0
+   },
+   "truetree_cluster_stratum_n_loci": 219,
+   "truetree_cluster_stratum_loci_covered": 133,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.47604724216025285,
+    "lo95": 0.4011897572427894,
+    "hi95": 0.5774936057025768
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 13.0,
+    "lo95": 0.0,
+    "hi95": 81.025
+   },
+   "blur15mut_cluster_stratum_n_loci": 1427,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "P_sister400_T650_8": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.6293420998961692,
+    "lo95": 0.5105257644554758,
+    "hi95": 0.7222463028378292
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 0.0
+   },
+   "truetree_cluster_stratum_n_loci": 782,
+   "truetree_cluster_stratum_loci_covered": 141,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.6051031324075368,
+    "lo95": 0.49446792436771003,
+    "hi95": 0.6747724907468667
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 7.025000000000006
+   },
+   "blur15mut_cluster_stratum_n_loci": 2098,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "WA_BTA80_T650_4": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.8803400317898331,
+    "lo95": 0.7958448448841852,
+    "hi95": 0.9337379683587163
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 0.0
+   },
+   "truetree_cluster_stratum_n_loci": 585,
+   "truetree_cluster_stratum_loci_covered": 140,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.5054042499651451,
+    "lo95": 0.4121226239522523,
+    "hi95": 0.5507146866352258
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 57.025000000000006
+   },
+   "blur15mut_cluster_stratum_n_loci": 1782,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  },
+  "WA_BTA80_T650_8": {
+   "truetree_cluster_stratum_nested": {
+    "point": 0.8199056092567402,
+    "lo95": 0.7519014836051416,
+    "hi95": 0.8946028257044322
+   },
+   "truetree_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 0.0
+   },
+   "truetree_cluster_stratum_n_loci": 1194,
+   "truetree_cluster_stratum_loci_covered": 137,
+   "blur15mut_cluster_stratum_nested": {
+    "point": 0.608191676713298,
+    "lo95": 0.5174035482459253,
+    "hi95": 0.673706369648592
+   },
+   "blur15mut_cluster_stratum_gap": {
+    "point": 0.0,
+    "lo95": 0.0,
+    "hi95": 0.0
+   },
+   "blur15mut_cluster_stratum_n_loci": 2336,
+   "blur15mut_cluster_stratum_loci_covered": 141
+  }
+ }
+}

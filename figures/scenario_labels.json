@@ -1,0 +1,20 @@
+{
+ "labels": {
+  "Z_single_T610": "Zero flow",
+  "Z_single_T610_SA4": "Zero flow + 4% super-archaic",
+  "Z_single_T610_steepB": "Zero flow, steep B (Ne∝B²)",
+  "P_single_T650_afr2": "African stem, 2%",
+  "P_single_T650_afr4": "African stem, 4%",
+  "P_single_T650_afr8": "African stem, 8%",
+  "P_single_T650_afr4_steepB": "African stem 4%, steep B",
+  "P_single_T690_afr4": "African stem 4%, split 690 ka",
+  "P_8020_T650_A4": "Inside-Africa 80/20, 4% from A",
+  "P_sister350_T650_4": "Isolated sister 350 ka, 4%",
+  "P_sister400_T650_4": "Isolated sister 400 ka, 4%",
+  "P_sister450_T650_4": "Isolated sister 450 ka, 4%",
+  "P_sister500_T650_4": "Isolated sister 500 ka, 4%",
+  "P_sister400_T650_8": "Isolated sister 400 ka, 8%",
+  "WA_BTA80_T650_4": "Outside core + 80% back-to-Africa, 4%",
+  "WA_BTA80_T650_8": "Outside core + 80% back-to-Africa, 8%"
+ }
+}

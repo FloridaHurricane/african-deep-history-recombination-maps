@@ -1,0 +1,2180 @@
+{
+ "reich_targets": {
+  "window_rate": 0.0005481739130434783,
+  "loci_per_Gb": 49.04347826086956,
+  "share_lowest_B_quintile": 0.6666666666666666,
+  "fwd_over_swap": 4.35,
+  "frac_nested": 0.362,
+  "gap_median_ka": 14.0,
+  "TAfr_pct_median": 10.0,
+  "frac_TAfr_pct_le10": 0.504,
+  "frac_TAfrDen_gt_1000ka": 0.773,
+  "frac_TAfrDen_gt_1200ka": 0.631
+ },
+ "scenarios": {
+  "Z_single_T610": {
+   "spec": {
+    "name": "Z_single_T610",
+    "model": "single",
+    "T_HA": 610
+   },
+   "A625": {
+    "genome_window_rate": 0.08720849405548216,
+    "genome_loci_per_Gb": 6215.393948716092,
+    "share_lowest_B_quintile": 0.4404870147485575,
+    "rate_reich_loci_frozen": 0.175795
+   },
+   "fwd": {
+    "genome_window_rate": 0.0003204628942653951,
+    "genome_loci_per_Gb": 58.83769747199652,
+    "share_lowest_B_quintile": 0.3067566957101151,
+    "rate_reich_loci_frozen": 0.001055
+   },
+   "swap": {
+    "genome_window_rate": 0.0004356806789598451,
+    "genome_loci_per_Gb": 53.413257089086336,
+    "share_lowest_B_quintile": 0.4865451909877618,
+    "rate_reich_loci_frozen": 0.00103
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.00010358679719874775,
+    "genome_loci_per_Gb": 14.20314507518865,
+    "share_lowest_B_quintile": 0.36601878654370573,
+    "rate_reich_loci_frozen": 0.00079
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0001738574220517182,
+    "genome_loci_per_Gb": 17.598215739852698,
+    "share_lowest_B_quintile": 0.5179757346707559,
+    "rate_reich_loci_frozen": 0.00081
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0008609811621215686,
+    "genome_loci_per_Gb": 366.70011400445156,
+    "share_lowest_B_quintile": 0.44579799187367114,
+    "rate_reich_loci_frozen": 0.003795
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.001054093302690867,
+    "genome_loci_per_Gb": 392.42304699516836,
+    "share_lowest_B_quintile": 0.4587436963789855,
+    "rate_reich_loci_frozen": 0.00281
+   },
+   "fwd_over_swap": {
+    "raw": 0.7355453425900735,
+    "mut": 0.595814639238889,
+    "blur15_mut": 0.8167978678203097
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 344,
+     "frac_nested": 0.042029199459929945,
+     "gap_median_ka": 84.0,
+     "TAfr_median_ka": 530.1575661696778,
+     "TAfr_pct_median": 4.744228217006568,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7503990551849495,
+     "frac_TAfrDen_gt_1200ka": 0.5875507084575095,
+     "frac_window_nested_mean": 0.0510131915583517,
+     "frac_TAfr_ge_600": 0.13823763697819116
+    },
+    "fwd|reich_strata": {
+     "n_loci": 257,
+     "frac_nested": 0.012730937041960658,
+     "gap_median_ka": 71.0,
+     "TAfr_median_ka": 548.4259680892461,
+     "TAfr_pct_median": 5.339350364633286,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.5853031267323642,
+     "frac_TAfrDen_gt_1200ka": 0.5022439554505447,
+     "frac_window_nested_mean": 0.14370285801595367,
+     "frac_TAfr_ge_600": 0.31432582216098576,
+     "reich_loci_covered": 127
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 4,
+     "frac_nested": 0.25,
+     "gap_median_ka": 58.0,
+     "TAfr_median_ka": 539.2721662282103,
+     "TAfr_pct_median": 5.037669459474131,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.5,
+     "frac_TAfrDen_gt_1200ka": 0.25,
+     "frac_window_nested_mean": 0.0,
+     "frac_TAfr_ge_600": 0.25
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 1735,
+     "frac_nested": 0.43670480203649636,
+     "gap_median_ka": 28.0,
+     "TAfr_median_ka": 659.8432898080874,
+     "TAfr_pct_median": 10.37582842330034,
+     "frac_TAfr_pct_le10": 0.46237912497474,
+     "frac_TAfrDen_gt_1000ka": 0.921349531674432,
+     "frac_TAfrDen_gt_1200ka": 0.7706417445728838,
+     "frac_window_nested_mean": 0.43993065055215747,
+     "frac_TAfr_ge_600": 0.6301961363911703
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 1599,
+     "frac_nested": 0.41746128708821706,
+     "gap_median_ka": 36.0,
+     "TAfr_median_ka": 659.6083733070601,
+     "TAfr_pct_median": 10.37582842330034,
+     "frac_TAfr_pct_le10": 0.4647133137466577,
+     "frac_TAfrDen_gt_1000ka": 0.8889549801516538,
+     "frac_TAfrDen_gt_1200ka": 0.6881826014190175,
+     "frac_window_nested_mean": 0.41933246132071667,
+     "frac_TAfr_ge_600": 0.6124376338502083,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 211,
+     "frac_nested": 0.41232227488151657,
+     "gap_median_ka": 55.0,
+     "TAfr_median_ka": 640.3234651053848,
+     "TAfr_pct_median": 9.453646902879068,
+     "frac_TAfr_pct_le10": 0.5592417061611374,
+     "frac_TAfrDen_gt_1000ka": 0.8578199052132701,
+     "frac_TAfrDen_gt_1200ka": 0.7298578199052133,
+     "frac_window_nested_mean": 0.42225231324757395,
+     "frac_TAfr_ge_600": 0.5829383886255924
+    }
+   }
+  },
+  "Z_single_T610_SA4": {
+   "spec": {
+    "name": "Z_single_T610_SA4",
+    "model": "single",
+    "T_HA": 610,
+    "sa": 0.04
+   },
+   "A625": {
+    "genome_window_rate": 0.0873363402761441,
+    "genome_loci_per_Gb": 6158.472521307975,
+    "share_lowest_B_quintile": 0.45964108482005916,
+    "rate_reich_loci_frozen": 0.177995
+   },
+   "fwd": {
+    "genome_window_rate": 0.0005654908524999547,
+    "genome_loci_per_Gb": 61.323989793887186,
+    "share_lowest_B_quintile": 0.5191520912754376,
+    "rate_reich_loci_frozen": 0.001725
+   },
+   "swap": {
+    "genome_window_rate": 0.0006482210781563852,
+    "genome_loci_per_Gb": 58.01550822460686,
+    "share_lowest_B_quintile": 0.3681243683061035,
+    "rate_reich_loci_frozen": 0.00032
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.0002610591556432203,
+    "genome_loci_per_Gb": 15.963428095763739,
+    "share_lowest_B_quintile": 0.7060869004650506,
+    "rate_reich_loci_frozen": 0.001005
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.00037364778053238266,
+    "genome_loci_per_Gb": 21.265268453339605,
+    "share_lowest_B_quintile": 0.3899695614377075,
+    "rate_reich_loci_frozen": 0.00016
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.001265686379182425,
+    "genome_loci_per_Gb": 491.3018222616311,
+    "share_lowest_B_quintile": 0.5219041994066749,
+    "rate_reich_loci_frozen": 0.00324
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.0010179741589909702,
+    "genome_loci_per_Gb": 375.79595012757636,
+    "share_lowest_B_quintile": 0.44507172522192534,
+    "rate_reich_loci_frozen": 0.00231
+   },
+   "fwd_over_swap": {
+    "raw": 0.8723734410307596,
+    "mut": 0.698677121194877,
+    "blur15_mut": 1.2433384167992934
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 374,
+     "frac_nested": 0.07241005363215863,
+     "gap_median_ka": 82.0,
+     "TAfr_median_ka": 532.9196283100615,
+     "TAfr_pct_median": 4.898277926566653,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7156344750761695,
+     "frac_TAfrDen_gt_1200ka": 0.5919706682994843,
+     "frac_window_nested_mean": 0.0694562377712142,
+     "frac_TAfr_ge_600": 0.17891894683260423
+    },
+    "fwd|reich_strata": {
+     "n_loci": 281,
+     "frac_nested": 0.01912772019154998,
+     "gap_median_ka": 126.0,
+     "TAfr_median_ka": 489.240756023799,
+     "TAfr_pct_median": 3.541435198422031,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.6701476025944112,
+     "frac_TAfrDen_gt_1200ka": 0.45126083530338845,
+     "frac_window_nested_mean": 0.020234762610649135,
+     "frac_TAfr_ge_600": 0.0608110565557374,
+     "reich_loci_covered": 141
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 9,
+     "frac_nested": 0.0,
+     "gap_median_ka": 123.0,
+     "TAfr_median_ka": 496.56210994273357,
+     "TAfr_pct_median": 3.7749052858254437,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.6666666666666666,
+     "frac_TAfrDen_gt_1200ka": 0.5555555555555556,
+     "frac_window_nested_mean": 0.0,
+     "frac_TAfr_ge_600": 0.1111111111111111
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 2282,
+     "frac_nested": 0.41654017723131226,
+     "gap_median_ka": 43.0,
+     "TAfr_median_ka": 649.6962052137198,
+     "TAfr_pct_median": 9.894236269701965,
+     "frac_TAfr_pct_le10": 0.5019530509030812,
+     "frac_TAfrDen_gt_1000ka": 0.951298405920037,
+     "frac_TAfrDen_gt_1200ka": 0.84875135498086,
+     "frac_window_nested_mean": 0.4190998534640051,
+     "frac_TAfr_ge_600": 0.6372038056960209
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 2150,
+     "frac_nested": 0.3897355807831282,
+     "gap_median_ka": 60.0,
+     "TAfr_median_ka": 643.3255002392874,
+     "TAfr_pct_median": 9.625137384412156,
+     "frac_TAfr_pct_le10": 0.5223993665953539,
+     "frac_TAfrDen_gt_1000ka": 0.9463685324839863,
+     "frac_TAfrDen_gt_1200ka": 0.8057291564041612,
+     "frac_window_nested_mean": 0.3916110417655005,
+     "frac_TAfr_ge_600": 0.615239150015272,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 215,
+     "frac_nested": 0.3488372093023256,
+     "gap_median_ka": 73.0,
+     "TAfr_median_ka": 615.4526480137845,
+     "TAfr_pct_median": 8.297075387705616,
+     "frac_TAfr_pct_le10": 0.5906976744186047,
+     "frac_TAfrDen_gt_1000ka": 0.7813953488372093,
+     "frac_TAfrDen_gt_1200ka": 0.6837209302325581,
+     "frac_window_nested_mean": 0.357984496124031,
+     "frac_TAfr_ge_600": 0.5767441860465117
+    }
+   }
+  },
+  "Z_single_T610_steepB": {
+   "spec": {
+    "name": "Z_single_T610_steepB",
+    "model": "single",
+    "T_HA": 610,
+    "bexp": 2.0
+   },
+   "A625": {
+    "genome_window_rate": 0.19411299026438175,
+    "genome_loci_per_Gb": 8331.198946816017,
+    "share_lowest_B_quintile": 0.5294646707854709,
+    "rate_reich_loci_frozen": 0.46596
+   },
+   "fwd": {
+    "genome_window_rate": 0.000799070230361376,
+    "genome_loci_per_Gb": 83.40665206927127,
+    "share_lowest_B_quintile": 0.28705413495625426,
+    "rate_reich_loci_frozen": 0.004185
+   },
+   "swap": {
+    "genome_window_rate": 0.0005989620166120772,
+    "genome_loci_per_Gb": 75.0149291543765,
+    "share_lowest_B_quintile": 0.26019615556127573,
+    "rate_reich_loci_frozen": 0.002005
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.0003269469426901431,
+    "genome_loci_per_Gb": 25.860824089321582,
+    "share_lowest_B_quintile": 0.24153123177831473,
+    "rate_reich_loci_frozen": 0.00273
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.00026007374097464757,
+    "genome_loci_per_Gb": 22.327500407158755,
+    "share_lowest_B_quintile": 0.23477040495938786,
+    "rate_reich_loci_frozen": 0.00121
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0011431421798374984,
+    "genome_loci_per_Gb": 412.16255587122924,
+    "share_lowest_B_quintile": 0.2748179628748426,
+    "rate_reich_loci_frozen": 0.005005
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.001116693961383254,
+    "genome_loci_per_Gb": 428.19619623242426,
+    "share_lowest_B_quintile": 0.2565435294737247,
+    "rate_reich_loci_frozen": 0.00205
+   },
+   "fwd_over_swap": {
+    "raw": 1.3340916589021379,
+    "mut": 1.2571316945143434,
+    "blur15_mut": 1.0236843928317503
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 507,
+     "frac_nested": 0.07505963700347247,
+     "gap_median_ka": 114.0,
+     "TAfr_median_ka": 504.1998730364062,
+     "TAfr_pct_median": 11.544638506360725,
+     "frac_TAfr_pct_le10": 0.4258044079854462,
+     "frac_TAfrDen_gt_1000ka": 0.7134028402292404,
+     "frac_TAfrDen_gt_1200ka": 0.5502041055425801,
+     "frac_window_nested_mean": 0.07562638207504327,
+     "frac_TAfr_ge_600": 0.17266363428278841
+    },
+    "fwd|reich_strata": {
+     "n_loci": 356,
+     "frac_nested": 0.020888331998099273,
+     "gap_median_ka": 59.0,
+     "TAfr_median_ka": 554.8293963672563,
+     "TAfr_pct_median": 14.682450489495308,
+     "frac_TAfr_pct_le10": 0.29835432704438136,
+     "frac_TAfrDen_gt_1000ka": 0.33369457131047237,
+     "frac_TAfrDen_gt_1200ka": 0.2574598124183221,
+     "frac_window_nested_mean": 0.02133414444614128,
+     "frac_TAfr_ge_600": 0.03628520021890653,
+     "reich_loci_covered": 141
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 13,
+     "frac_nested": 0.0,
+     "gap_median_ka": 192.0,
+     "TAfr_median_ka": 426.10798153074364,
+     "TAfr_pct_median": 7.193830938636657,
+     "frac_TAfr_pct_le10": 0.6923076923076923,
+     "frac_TAfrDen_gt_1000ka": 0.5384615384615384,
+     "frac_TAfrDen_gt_1200ka": 0.3076923076923077,
+     "frac_window_nested_mean": 0.0,
+     "frac_TAfr_ge_600": 0.15384615384615385
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 2065,
+     "frac_nested": 0.3190988612612597,
+     "gap_median_ka": 103.0,
+     "TAfr_median_ka": 583.1535748065091,
+     "TAfr_pct_median": 16.70561811223105,
+     "frac_TAfr_pct_le10": 0.27514810760118485,
+     "frac_TAfrDen_gt_1000ka": 0.885520897292672,
+     "frac_TAfrDen_gt_1200ka": 0.688725645692504,
+     "frac_window_nested_mean": 0.3208725324295305,
+     "frac_TAfr_ge_600": 0.46360516523269696
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 1901,
+     "frac_nested": 0.1983740668083631,
+     "gap_median_ka": 181.0,
+     "TAfr_median_ka": 534.509254751456,
+     "TAfr_pct_median": 13.378345804455222,
+     "frac_TAfr_pct_le10": 0.35321008994370984,
+     "frac_TAfrDen_gt_1000ka": 0.8198194452457293,
+     "frac_TAfrDen_gt_1200ka": 0.4457518252651649,
+     "frac_window_nested_mean": 0.19999024544195704,
+     "frac_TAfr_ge_600": 0.30998977821696344,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 202,
+     "frac_nested": 0.2079207920792079,
+     "gap_median_ka": 156.0,
+     "TAfr_median_ka": 489.7874194336682,
+     "TAfr_pct_median": 10.606823998841858,
+     "frac_TAfr_pct_le10": 0.4405940594059406,
+     "frac_TAfrDen_gt_1000ka": 0.6237623762376238,
+     "frac_TAfrDen_gt_1200ka": 0.38613861386138615,
+     "frac_window_nested_mean": 0.2079207920792079,
+     "frac_TAfr_ge_600": 0.3613861386138614
+    }
+   }
+  },
+  "P_single_T650_afr2": {
+   "spec": {
+    "name": "P_single_T650_afr2",
+    "model": "single",
+    "T_HA": 650,
+    "pulse": [
+     "AFR",
+     320,
+     0.02
+    ]
+   },
+   "A625": {
+    "genome_window_rate": 0.08722701498344221,
+    "genome_loci_per_Gb": 6161.093266498977,
+    "share_lowest_B_quintile": 0.44275024558751935,
+    "rate_reich_loci_frozen": 0.178135
+   },
+   "fwd": {
+    "genome_window_rate": 0.000618949168491341,
+    "genome_loci_per_Gb": 65.70945151191617,
+    "share_lowest_B_quintile": 0.36517501735920765,
+    "rate_reich_loci_frozen": 0.0022
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.0002879228569877491,
+    "genome_loci_per_Gb": 28.2068728397966,
+    "share_lowest_B_quintile": 0.40435663464774624,
+    "rate_reich_loci_frozen": 0.001765
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0008116520692712763,
+    "genome_loci_per_Gb": 319.81759287743614,
+    "share_lowest_B_quintile": 0.4229063776644018,
+    "rate_reich_loci_frozen": 0.00337
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.0006361168817068095,
+    "genome_loci_per_Gb": 305.457013083368,
+    "share_lowest_B_quintile": 0.5538109642697786,
+    "rate_reich_loci_frozen": 0.00126
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 1.275948009890063
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 406,
+     "frac_nested": 0.7782918453280898,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 543.033166437602,
+     "TAfr_pct_median": 5.54542898246503,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7523663171925303,
+     "frac_TAfrDen_gt_1200ka": 0.6315994569243523,
+     "frac_window_nested_mean": 0.826742290327307,
+     "frac_TAfr_ge_600": 0.17907038227348213
+    },
+    "fwd|reich_strata": {
+     "n_loci": 315,
+     "frac_nested": 0.7197345709804113,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 529.8546700890109,
+     "TAfr_pct_median": 4.995391180036553,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7821634894388652,
+     "frac_TAfrDen_gt_1200ka": 0.5515506683640604,
+     "frac_window_nested_mean": 0.7987198632082193,
+     "frac_TAfr_ge_600": 0.12306264246277561,
+     "reich_loci_covered": 70
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 8,
+     "frac_nested": 0.875,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 540.948650989764,
+     "TAfr_pct_median": 5.435089484446536,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 1.0,
+     "frac_TAfrDen_gt_1200ka": 0.75,
+     "frac_window_nested_mean": 0.9613970588235294,
+     "frac_TAfr_ge_600": 0.25
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 1533,
+     "frac_nested": 0.4126072796241139,
+     "gap_median_ka": 40.0,
+     "TAfr_median_ka": 639.8267375868863,
+     "TAfr_pct_median": 9.49013274280234,
+     "frac_TAfr_pct_le10": 0.5280955490272409,
+     "frac_TAfrDen_gt_1000ka": 0.9124163151033415,
+     "frac_TAfrDen_gt_1200ka": 0.7491569270045899,
+     "frac_window_nested_mean": 0.4163666432512664,
+     "frac_TAfr_ge_600": 0.594639753211599
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 1428,
+     "frac_nested": 0.3046707926640291,
+     "gap_median_ka": 84.0,
+     "TAfr_median_ka": 619.4944106834157,
+     "TAfr_pct_median": 8.48598258265323,
+     "frac_TAfr_pct_le10": 0.5789756772766094,
+     "frac_TAfrDen_gt_1000ka": 0.8946934921064096,
+     "frac_TAfrDen_gt_1200ka": 0.6765094385063866,
+     "frac_window_nested_mean": 0.30913045466039935,
+     "frac_TAfr_ge_600": 0.5357950860187288,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 181,
+     "frac_nested": 0.430939226519337,
+     "gap_median_ka": 32.0,
+     "TAfr_median_ka": 648.7424505096202,
+     "TAfr_pct_median": 9.895443024918114,
+     "frac_TAfr_pct_le10": 0.5082872928176796,
+     "frac_TAfrDen_gt_1000ka": 0.8287292817679558,
+     "frac_TAfrDen_gt_1200ka": 0.6685082872928176,
+     "frac_window_nested_mean": 0.41252302025782683,
+     "frac_TAfr_ge_600": 0.6022099447513812
+    }
+   }
+  },
+  "P_single_T650_afr4": {
+   "spec": {
+    "name": "P_single_T650_afr4",
+    "model": "single",
+    "T_HA": 650,
+    "pulse": [
+     "AFR",
+     320,
+     0.04
+    ]
+   },
+   "A625": {
+    "genome_window_rate": 0.08775329780496191,
+    "genome_loci_per_Gb": 6151.43256546208,
+    "share_lowest_B_quintile": 0.447903912490896,
+    "rate_reich_loci_frozen": 0.173275
+   },
+   "fwd": {
+    "genome_window_rate": 0.0014663802681819005,
+    "genome_loci_per_Gb": 113.35797397803151,
+    "share_lowest_B_quintile": 0.44159092446050796,
+    "rate_reich_loci_frozen": 0.00346
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.000771050650549212,
+    "genome_loci_per_Gb": 54.3058395613543,
+    "share_lowest_B_quintile": 0.4456637478018157,
+    "rate_reich_loci_frozen": 0.0027
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0013476963862398435,
+    "genome_loci_per_Gb": 402.13378331915817,
+    "share_lowest_B_quintile": 0.4680419818449267,
+    "rate_reich_loci_frozen": 0.004315
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.0006772315014205316,
+    "genome_loci_per_Gb": 322.21639130670815,
+    "share_lowest_B_quintile": 0.5284121440265451,
+    "rate_reich_loci_frozen": 0.001495
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 1.99000841427632
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 741,
+     "frac_nested": 0.775475214609831,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 542.8661985585794,
+     "TAfr_pct_median": 5.381911094623696,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7627953753626716,
+     "frac_TAfrDen_gt_1200ka": 0.5956188066456214,
+     "frac_window_nested_mean": 0.8254892121725597,
+     "frac_TAfr_ge_600": 0.18546519748893528
+    },
+    "fwd|reich_strata": {
+     "n_loci": 615,
+     "frac_nested": 0.6823118654050655,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 527.2256091950363,
+     "TAfr_pct_median": 4.807622382873999,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7682433931498437,
+     "frac_TAfrDen_gt_1200ka": 0.38747506535721804,
+     "frac_window_nested_mean": 0.7729844648715942,
+     "frac_TAfr_ge_600": 0.22253935706074454,
+     "reich_loci_covered": 141
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 13,
+     "frac_nested": 0.7692307692307693,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 469.76993989498885,
+     "TAfr_pct_median": 2.930139764028882,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.5384615384615384,
+     "frac_TAfrDen_gt_1200ka": 0.5384615384615384,
+     "frac_window_nested_mean": 0.8727138246369015,
+     "frac_TAfr_ge_600": 0.07692307692307693
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 1888,
+     "frac_nested": 0.46164722262284547,
+     "gap_median_ka": 12.0,
+     "TAfr_median_ka": 633.8109056245105,
+     "TAfr_pct_median": 9.224633439496209,
+     "frac_TAfr_pct_le10": 0.5454033479410223,
+     "frac_TAfrDen_gt_1000ka": 0.878281133176269,
+     "frac_TAfrDen_gt_1200ka": 0.7517371614973507,
+     "frac_window_nested_mean": 0.4682521239614576,
+     "frac_TAfr_ge_600": 0.602621284056139
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 1763,
+     "frac_nested": 0.38228511607249355,
+     "gap_median_ka": 56.0,
+     "TAfr_median_ka": 618.0545476684148,
+     "TAfr_pct_median": 8.513070682759993,
+     "frac_TAfr_pct_le10": 0.5775448602380688,
+     "frac_TAfrDen_gt_1000ka": 0.8475789001892773,
+     "frac_TAfrDen_gt_1200ka": 0.6986736554070876,
+     "frac_window_nested_mean": 0.39076177011535207,
+     "frac_TAfr_ge_600": 0.5671339113741202,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 178,
+     "frac_nested": 0.5280898876404494,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 656.6539438313923,
+     "TAfr_pct_median": 10.305741508477947,
+     "frac_TAfr_pct_le10": 0.4887640449438202,
+     "frac_TAfrDen_gt_1000ka": 0.7865168539325843,
+     "frac_TAfrDen_gt_1200ka": 0.601123595505618,
+     "frac_window_nested_mean": 0.5326220375790766,
+     "frac_TAfr_ge_600": 0.6179775280898876
+    }
+   }
+  },
+  "P_single_T650_afr8": {
+   "spec": {
+    "name": "P_single_T650_afr8",
+    "model": "single",
+    "T_HA": 650,
+    "pulse": [
+     "AFR",
+     320,
+     0.08
+    ]
+   },
+   "A625": {
+    "genome_window_rate": 0.08370125821103491,
+    "genome_loci_per_Gb": 6106.509744666219,
+    "share_lowest_B_quintile": 0.4257871773816942,
+    "rate_reich_loci_frozen": 0.1821
+   },
+   "fwd": {
+    "genome_window_rate": 0.0025114196268616203,
+    "genome_loci_per_Gb": 209.48191310327354,
+    "share_lowest_B_quintile": 0.4668565210461527,
+    "rate_reich_loci_frozen": 0.008085
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.0013076517797361612,
+    "genome_loci_per_Gb": 91.07209424367998,
+    "share_lowest_B_quintile": 0.5034983392757023,
+    "rate_reich_loci_frozen": 0.00558
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0018745865076636326,
+    "genome_loci_per_Gb": 472.1862615587846,
+    "share_lowest_B_quintile": 0.46789155773119473,
+    "rate_reich_loci_frozen": 0.006685
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.00048520321745896747,
+    "genome_loci_per_Gb": 263.23428819601526,
+    "share_lowest_B_quintile": 0.39247594853431095,
+    "rate_reich_loci_frozen": 0.001015
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 3.863507990488876
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 1240,
+     "frac_nested": 0.7947176875273191,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 537.6644199920478,
+     "TAfr_pct_median": 4.873536653335988,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7481643340030995,
+     "frac_TAfrDen_gt_1200ka": 0.610800367651505,
+     "frac_window_nested_mean": 0.8286144149103574,
+     "frac_TAfr_ge_600": 0.13905407483297602
+    },
+    "fwd|reich_strata": {
+     "n_loci": 957,
+     "frac_nested": 0.6913846759283799,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 527.5453509367578,
+     "TAfr_pct_median": 4.574318714826007,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.6395446706681188,
+     "frac_TAfrDen_gt_1200ka": 0.4906138539254829,
+     "frac_window_nested_mean": 0.781353836366546,
+     "frac_TAfr_ge_600": 0.12518544241814786,
+     "reich_loci_covered": 141
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 30,
+     "frac_nested": 0.6333333333333333,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 495.07074490401664,
+     "TAfr_pct_median": 3.648177874088417,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.6,
+     "frac_TAfrDen_gt_1200ka": 0.43333333333333335,
+     "frac_window_nested_mean": 0.7466747475427862,
+     "frac_TAfr_ge_600": 0.06666666666666667
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 2300,
+     "frac_nested": 0.6169925174808961,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 648.9577466464856,
+     "TAfr_pct_median": 9.522006677403592,
+     "frac_TAfr_pct_le10": 0.5226028642781905,
+     "frac_TAfrDen_gt_1000ka": 0.8763187439316749,
+     "frac_TAfrDen_gt_1200ka": 0.7553119102335315,
+     "frac_window_nested_mean": 0.6200377759113873,
+     "frac_TAfr_ge_600": 0.6129930517138665
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 2147,
+     "frac_nested": 0.6042165883110965,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 653.8588750387904,
+     "TAfr_pct_median": 9.741059689473587,
+     "frac_TAfr_pct_le10": 0.5064645645856256,
+     "frac_TAfrDen_gt_1000ka": 0.8365176680881686,
+     "frac_TAfrDen_gt_1200ka": 0.6764105452349957,
+     "frac_window_nested_mean": 0.6097379010560523,
+     "frac_TAfr_ge_600": 0.6187290824517621,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 190,
+     "frac_nested": 0.6473684210526316,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 636.7965372927023,
+     "TAfr_pct_median": 8.941707669061362,
+     "frac_TAfr_pct_le10": 0.5684210526315789,
+     "frac_TAfrDen_gt_1000ka": 0.8210526315789474,
+     "frac_TAfrDen_gt_1200ka": 0.6263157894736842,
+     "frac_window_nested_mean": 0.663670816339042,
+     "frac_TAfr_ge_600": 0.5894736842105263
+    }
+   }
+  },
+  "P_single_T650_afr4_steepB": {
+   "spec": {
+    "name": "P_single_T650_afr4_steepB",
+    "model": "single",
+    "T_HA": 650,
+    "pulse": [
+     "AFR",
+     320,
+     0.04
+    ],
+    "bexp": 2.0
+   },
+   "A625": {
+    "genome_window_rate": 0.1957799125965871,
+    "genome_loci_per_Gb": 8326.553898771284,
+    "share_lowest_B_quintile": 0.5284271903752602,
+    "rate_reich_loci_frozen": 0.46799
+   },
+   "fwd": {
+    "genome_window_rate": 0.0026266325256510017,
+    "genome_loci_per_Gb": 175.86932918333,
+    "share_lowest_B_quintile": 0.3789514375233292,
+    "rate_reich_loci_frozen": 0.013295
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.0014038694558549428,
+    "genome_loci_per_Gb": 88.01306527207252,
+    "share_lowest_B_quintile": 0.4262105978623403,
+    "rate_reich_loci_frozen": 0.011095
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0020917297913537578,
+    "genome_loci_per_Gb": 507.3003564901105,
+    "share_lowest_B_quintile": 0.432295035222441,
+    "rate_reich_loci_frozen": 0.011095
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.0005885696965310074,
+    "genome_loci_per_Gb": 278.1912198476321,
+    "share_lowest_B_quintile": 0.26806113460589487,
+    "rate_reich_loci_frozen": 0.00098
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 3.553920298109605
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 1173,
+     "frac_nested": 0.7053797750011188,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 525.7701333509829,
+     "TAfr_pct_median": 13.087878340963785,
+     "frac_TAfr_pct_le10": 0.31303726881588767,
+     "frac_TAfrDen_gt_1000ka": 0.7296118879913651,
+     "frac_TAfrDen_gt_1200ka": 0.5760550648928381,
+     "frac_window_nested_mean": 0.7745706458457672,
+     "frac_TAfr_ge_600": 0.14413273771275317
+    },
+    "fwd|reich_strata": {
+     "n_loci": 951,
+     "frac_nested": 0.6167389308097275,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 436.7853135294735,
+     "TAfr_pct_median": 8.169029433054051,
+     "frac_TAfr_pct_le10": 0.6159418821334136,
+     "frac_TAfrDen_gt_1000ka": 0.7882441401615325,
+     "frac_TAfrDen_gt_1200ka": 0.35640466572064855,
+     "frac_window_nested_mean": 0.689699276975418,
+     "frac_TAfr_ge_600": 0.073062154794156,
+     "reich_loci_covered": 141
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 32,
+     "frac_nested": 0.3125,
+     "gap_median_ka": 9.0,
+     "TAfr_median_ka": 498.76713070369146,
+     "TAfr_pct_median": 11.42271961238486,
+     "frac_TAfr_pct_le10": 0.4375,
+     "frac_TAfrDen_gt_1000ka": 0.5,
+     "frac_TAfrDen_gt_1200ka": 0.1875,
+     "frac_window_nested_mean": 0.5541675643584563,
+     "frac_TAfr_ge_600": 0.03125
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 2422,
+     "frac_nested": 0.4562825219800652,
+     "gap_median_ka": 25.0,
+     "TAfr_median_ka": 597.7378627695016,
+     "TAfr_pct_median": 17.77163222706791,
+     "frac_TAfr_pct_le10": 0.26860027627240923,
+     "frac_TAfrDen_gt_1000ka": 0.836718368904818,
+     "frac_TAfrDen_gt_1200ka": 0.6797385667543878,
+     "frac_window_nested_mean": 0.4620744926161028,
+     "frac_TAfr_ge_600": 0.49894476067835664
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 2258,
+     "frac_nested": 0.41687180614066,
+     "gap_median_ka": 60.0,
+     "TAfr_median_ka": 578.0950636159505,
+     "TAfr_pct_median": 16.523141175512563,
+     "frac_TAfr_pct_le10": 0.3516243107442268,
+     "frac_TAfrDen_gt_1000ka": 0.7863647477291512,
+     "frac_TAfrDen_gt_1200ka": 0.5531998686373885,
+     "frac_window_nested_mean": 0.42309654358580073,
+     "frac_TAfr_ge_600": 0.4727522089889502,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 186,
+     "frac_nested": 0.3172043010752688,
+     "gap_median_ka": 162.0,
+     "TAfr_median_ka": 482.8422256379817,
+     "TAfr_pct_median": 10.485847930728719,
+     "frac_TAfr_pct_le10": 0.4838709677419355,
+     "frac_TAfrDen_gt_1000ka": 0.6559139784946236,
+     "frac_TAfrDen_gt_1200ka": 0.43548387096774194,
+     "frac_window_nested_mean": 0.332815393815111,
+     "frac_TAfr_ge_600": 0.2903225806451613
+    }
+   }
+  },
+  "P_single_T690_afr4": {
+   "spec": {
+    "name": "P_single_T690_afr4",
+    "model": "single",
+    "T_HA": 690,
+    "pulse": [
+     "AFR",
+     320,
+     0.04
+    ]
+   },
+   "A625": {
+    "genome_window_rate": 0.0869354763757442,
+    "genome_loci_per_Gb": 6129.672011002334,
+    "share_lowest_B_quintile": 0.4372842132605357,
+    "rate_reich_loci_frozen": 0.167215
+   },
+   "fwd": {
+    "genome_window_rate": 0.001413575125314417,
+    "genome_loci_per_Gb": 112.17857078228768,
+    "share_lowest_B_quintile": 0.40831466708143666,
+    "rate_reich_loci_frozen": 0.00027
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.0007429175186840629,
+    "genome_loci_per_Gb": 50.67344058196558,
+    "share_lowest_B_quintile": 0.48015527703327043,
+    "rate_reich_loci_frozen": 0.00023
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0010077248873527442,
+    "genome_loci_per_Gb": 301.199037295742,
+    "share_lowest_B_quintile": 0.47724599345081964,
+    "rate_reich_loci_frozen": 0.000895
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.0002804790901359005,
+    "genome_loci_per_Gb": 172.653589330631,
+    "share_lowest_B_quintile": 0.39386872719894217,
+    "rate_reich_loci_frozen": 0.000275
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 3.5928699243300857
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 650,
+     "frac_nested": 0.8375627107160715,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 553.8503289131098,
+     "TAfr_pct_median": 5.511821791136606,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7875586778725943,
+     "frac_TAfrDen_gt_1200ka": 0.6358293945895371,
+     "frac_window_nested_mean": 0.8755955303660098,
+     "frac_TAfr_ge_600": 0.2052346308335081
+    },
+    "fwd|reich_strata": {
+     "n_loci": 522,
+     "frac_nested": 0.851844132247033,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 545.306906231181,
+     "TAfr_pct_median": 5.259932221639129,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.5747692654625122,
+     "frac_TAfrDen_gt_1200ka": 0.45090937821026583,
+     "frac_window_nested_mean": 0.8810278074419898,
+     "frac_TAfr_ge_600": 0.13115025194006288,
+     "reich_loci_covered": 141
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 2,
+     "frac_nested": 1.0,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 540.8024250510931,
+     "TAfr_pct_median": 5.059895215432221,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 1.0,
+     "frac_TAfrDen_gt_1200ka": 0.5,
+     "frac_window_nested_mean": 1.0,
+     "frac_TAfr_ge_600": 0.0
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 1392,
+     "frac_nested": 0.5711091191356216,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 647.4009640476621,
+     "TAfr_pct_median": 9.799004171115252,
+     "frac_TAfr_pct_le10": 0.5116323291213467,
+     "frac_TAfrDen_gt_1000ka": 0.8508155217079937,
+     "frac_TAfrDen_gt_1200ka": 0.7444552454375485,
+     "frac_window_nested_mean": 0.5783907880171651,
+     "frac_TAfr_ge_600": 0.6315222511138775
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 1309,
+     "frac_nested": 0.5689222711031277,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 642.3421495225224,
+     "TAfr_pct_median": 9.570438401404243,
+     "frac_TAfr_pct_le10": 0.5254191081857501,
+     "frac_TAfrDen_gt_1000ka": 0.7991351993571125,
+     "frac_TAfrDen_gt_1200ka": 0.7036200564777393,
+     "frac_window_nested_mean": 0.5745108609563715,
+     "frac_TAfr_ge_600": 0.6337156405732541,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 84,
+     "frac_nested": 0.3333333333333333,
+     "gap_median_ka": 69.0,
+     "TAfr_median_ka": 631.0742956418406,
+     "TAfr_pct_median": 9.0499131213695,
+     "frac_TAfr_pct_le10": 0.5119047619047619,
+     "frac_TAfrDen_gt_1000ka": 0.9166666666666666,
+     "frac_TAfrDen_gt_1200ka": 0.6785714285714286,
+     "frac_window_nested_mean": 0.2976190476190476,
+     "frac_TAfr_ge_600": 0.6190476190476191
+    }
+   }
+  },
+  "P_8020_T650_A4": {
+   "spec": {
+    "name": "P_8020_T650_A4",
+    "model": "8020",
+    "T_HA": 650,
+    "pulse": [
+     "A",
+     320,
+     0.04
+    ]
+   },
+   "A625": {
+    "genome_window_rate": 0.04335752384140714,
+    "genome_loci_per_Gb": 3267.1255496643203,
+    "share_lowest_B_quintile": 0.4730591911733826,
+    "rate_reich_loci_frozen": 0.10594
+   },
+   "fwd": {
+    "genome_window_rate": 0.0006008126888764227,
+    "genome_loci_per_Gb": 45.70791335661678,
+    "share_lowest_B_quintile": 0.3319044826575659,
+    "rate_reich_loci_frozen": 0.00172
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.00034149879661967753,
+    "genome_loci_per_Gb": 19.85034653734098,
+    "share_lowest_B_quintile": 0.40720973591750337,
+    "rate_reich_loci_frozen": 0.00141
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0006240656158954778,
+    "genome_loci_per_Gb": 185.3250031667903,
+    "share_lowest_B_quintile": 0.4519030495710059,
+    "rate_reich_loci_frozen": 0.0028
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.0002448545086046217,
+    "genome_loci_per_Gb": 115.75921535983785,
+    "share_lowest_B_quintile": 0.5185883723224721,
+    "rate_reich_loci_frozen": 0.00077
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 2.5487201336495966
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 308,
+     "frac_nested": 0.7930194210696139,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 545.4177284389336,
+     "TAfr_pct_median": 2.885042896436909,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.8278530325254915,
+     "frac_TAfrDen_gt_1200ka": 0.6751845407414887,
+     "frac_window_nested_mean": 0.8331168080292386,
+     "frac_TAfr_ge_600": 0.16353803548487353
+    },
+    "fwd|reich_strata": {
+     "n_loci": 239,
+     "frac_nested": 0.6276899509803922,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 542.7149068834244,
+     "TAfr_pct_median": 2.8409762219286665,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.9051132568411981,
+     "frac_TAfrDen_gt_1200ka": 0.7719524348200819,
+     "frac_window_nested_mean": 0.7013087818658786,
+     "frac_TAfr_ge_600": 0.052333616138763195,
+     "reich_loci_covered": 136
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 12,
+     "frac_nested": 0.5833333333333334,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 559.2933470209464,
+     "TAfr_pct_median": 3.1199122889560456,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.9166666666666666,
+     "frac_TAfrDen_gt_1200ka": 0.75,
+     "frac_window_nested_mean": 0.680871212121212,
+     "frac_TAfr_ge_600": 0.5
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 831,
+     "frac_nested": 0.47997582325195814,
+     "gap_median_ka": 5.0,
+     "TAfr_median_ka": 627.3225642184595,
+     "TAfr_pct_median": 4.39631594614647,
+     "frac_TAfr_pct_le10": 0.982237022940082,
+     "frac_TAfrDen_gt_1000ka": 0.9037133668806869,
+     "frac_TAfrDen_gt_1200ka": 0.7752621873610094,
+     "frac_window_nested_mean": 0.48431406724551973,
+     "frac_TAfr_ge_600": 0.5764567686838856
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 767,
+     "frac_nested": 0.45249415835331885,
+     "gap_median_ka": 39.0,
+     "TAfr_median_ka": 620.3945119231536,
+     "TAfr_pct_median": 4.259325898916054,
+     "frac_TAfr_pct_le10": 0.983704105266819,
+     "frac_TAfrDen_gt_1000ka": 0.8853724234139312,
+     "frac_TAfrDen_gt_1200ka": 0.7398459497597922,
+     "frac_window_nested_mean": 0.4569096403924407,
+     "frac_TAfr_ge_600": 0.5259310661885638,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 107,
+     "frac_nested": 0.37383177570093457,
+     "gap_median_ka": 17.0,
+     "TAfr_median_ka": 603.6434210070452,
+     "TAfr_pct_median": 3.96222067099763,
+     "frac_TAfr_pct_le10": 0.9813084112149533,
+     "frac_TAfrDen_gt_1000ka": 0.9532710280373832,
+     "frac_TAfrDen_gt_1200ka": 0.7476635514018691,
+     "frac_window_nested_mean": 0.41464969315436606,
+     "frac_TAfr_ge_600": 0.5607476635514018
+    }
+   }
+  },
+  "P_sister350_T650_4": {
+   "spec": {
+    "name": "P_sister350_T650_4",
+    "model": "single",
+    "T_HA": 650,
+    "pulse": [
+     "S",
+     320,
+     0.04
+    ],
+    "sister_split": 350
+   },
+   "A625": {
+    "genome_window_rate": 0.08400828188053057,
+    "genome_loci_per_Gb": 6185.705741843252,
+    "share_lowest_B_quintile": 0.43089240057129163,
+    "rate_reich_loci_frozen": 0.17223
+   },
+   "fwd": {
+    "genome_window_rate": 0.000946281102404951,
+    "genome_loci_per_Gb": 96.1034002280089,
+    "share_lowest_B_quintile": 0.3614639133304929,
+    "rate_reich_loci_frozen": 0.00197
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.00042656566113533957,
+    "genome_loci_per_Gb": 41.52078319248656,
+    "share_lowest_B_quintile": 0.46213937502028324,
+    "rate_reich_loci_frozen": 0.001545
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0011055540073469535,
+    "genome_loci_per_Gb": 379.4182153779338,
+    "share_lowest_B_quintile": 0.4559893095920026,
+    "rate_reich_loci_frozen": 0.003175
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.0005183562548632852,
+    "genome_loci_per_Gb": 266.1727076962053,
+    "share_lowest_B_quintile": 0.4398596817547007,
+    "rate_reich_loci_frozen": 0.000655
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 2.132807305737132
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 576,
+     "frac_nested": 0.7643882148916261,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 545.5639492548992,
+     "TAfr_pct_median": 5.181769312896979,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.770382637545968,
+     "frac_TAfrDen_gt_1200ka": 0.6464185042846894,
+     "frac_window_nested_mean": 0.8066444976575694,
+     "frac_TAfr_ge_600": 0.17023520129849345
+    },
+    "fwd|reich_strata": {
+     "n_loci": 426,
+     "frac_nested": 0.7849077629031269,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 547.3813708476774,
+     "TAfr_pct_median": 5.248202566004957,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.795701816065749,
+     "frac_TAfrDen_gt_1200ka": 0.6747178019984347,
+     "frac_window_nested_mean": 0.8336894660506252,
+     "frac_TAfr_ge_600": 0.1806955080303281,
+     "reich_loci_covered": 72
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 9,
+     "frac_nested": 0.8888888888888888,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 519.6254662862232,
+     "TAfr_pct_median": 4.32069572573786,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7777777777777778,
+     "frac_TAfrDen_gt_1200ka": 0.4444444444444444,
+     "frac_window_nested_mean": 0.8888888888888888,
+     "frac_TAfr_ge_600": 0.0
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 1783,
+     "frac_nested": 0.48287835711591004,
+     "gap_median_ka": 12.0,
+     "TAfr_median_ka": 643.8043772107818,
+     "TAfr_pct_median": 9.25774920830241,
+     "frac_TAfr_pct_le10": 0.5492375410346625,
+     "frac_TAfrDen_gt_1000ka": 0.9079163810992782,
+     "frac_TAfrDen_gt_1200ka": 0.7914242026648506,
+     "frac_window_nested_mean": 0.48892131691588736,
+     "frac_TAfr_ge_600": 0.610782261483863
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 1654,
+     "frac_nested": 0.39778059371434576,
+     "gap_median_ka": 28.0,
+     "TAfr_median_ka": 635.1839805937992,
+     "TAfr_pct_median": 8.877696612439143,
+     "frac_TAfr_pct_le10": 0.5947583101318343,
+     "frac_TAfrDen_gt_1000ka": 0.8695735769747873,
+     "frac_TAfrDen_gt_1200ka": 0.7223552335299815,
+     "frac_window_nested_mean": 0.4042502009453955,
+     "frac_TAfr_ge_600": 0.5917849404998656,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 140,
+     "frac_nested": 0.5,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 595.5900053243056,
+     "TAfr_pct_median": 7.070295651544485,
+     "frac_TAfr_pct_le10": 0.5928571428571429,
+     "frac_TAfrDen_gt_1000ka": 0.8714285714285714,
+     "frac_TAfrDen_gt_1200ka": 0.5714285714285714,
+     "frac_window_nested_mean": 0.5042857142857142,
+     "frac_TAfr_ge_600": 0.4785714285714286
+    }
+   }
+  },
+  "P_sister400_T650_4": {
+   "spec": {
+    "name": "P_sister400_T650_4",
+    "model": "single",
+    "T_HA": 650,
+    "pulse": [
+     "S",
+     320,
+     0.04
+    ],
+    "sister_split": 400
+   },
+   "A625": {
+    "genome_window_rate": 0.08691310852138036,
+    "genome_loci_per_Gb": 6126.789779410434,
+    "share_lowest_B_quintile": 0.4431104272305981,
+    "rate_reich_loci_frozen": 0.202095
+   },
+   "fwd": {
+    "genome_window_rate": 0.001361898355078627,
+    "genome_loci_per_Gb": 83.3417781075261,
+    "share_lowest_B_quintile": 0.6476620706135999,
+    "rate_reich_loci_frozen": 0.001065
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.0008599742132788042,
+    "genome_loci_per_Gb": 40.581422703172215,
+    "share_lowest_B_quintile": 0.7170084991415216,
+    "rate_reich_loci_frozen": 0.000935
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0012548273646875736,
+    "genome_loci_per_Gb": 356.17768408099744,
+    "share_lowest_B_quintile": 0.5788991147846687,
+    "rate_reich_loci_frozen": 0.002455
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.0005977929281048117,
+    "genome_loci_per_Gb": 280.37187166356017,
+    "share_lowest_B_quintile": 0.49301452853951616,
+    "rate_reich_loci_frozen": 0.001195
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 2.0991003835822615
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 458,
+     "frac_nested": 0.6631336105351153,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 551.4239810981336,
+     "TAfr_pct_median": 5.5468540109661415,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7560443378098164,
+     "frac_TAfrDen_gt_1200ka": 0.6068895137388586,
+     "frac_window_nested_mean": 0.7046145543111315,
+     "frac_TAfr_ge_600": 0.2138148538176765
+    },
+    "fwd|reich_strata": {
+     "n_loci": 358,
+     "frac_nested": 0.5398927987157955,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 508.1209963267378,
+     "TAfr_pct_median": 4.047070510848518,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.6927058505600832,
+     "frac_TAfrDen_gt_1200ka": 0.5900711322780131,
+     "frac_window_nested_mean": 0.6266161321204142,
+     "frac_TAfr_ge_600": 0.12870089796527098,
+     "reich_loci_covered": 141
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 5,
+     "frac_nested": 0.6,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 557.1411510653086,
+     "TAfr_pct_median": 5.7982000868605335,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.8,
+     "frac_TAfrDen_gt_1200ka": 0.8,
+     "frac_window_nested_mean": 0.6433333333333333,
+     "frac_TAfr_ge_600": 0.4
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 1620,
+     "frac_nested": 0.48195918910659524,
+     "gap_median_ka": 10.0,
+     "TAfr_median_ka": 652.9362823642858,
+     "TAfr_pct_median": 9.953130743200445,
+     "frac_TAfr_pct_le10": 0.5020770741464536,
+     "frac_TAfrDen_gt_1000ka": 0.8847329906133471,
+     "frac_TAfrDen_gt_1200ka": 0.7318713583249483,
+     "frac_window_nested_mean": 0.48691051533277396,
+     "frac_TAfr_ge_600": 0.6341486587102859
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 1513,
+     "frac_nested": 0.49522350182107167,
+     "gap_median_ka": 3.0,
+     "TAfr_median_ka": 652.9362823642858,
+     "TAfr_pct_median": 9.953130743200445,
+     "frac_TAfr_pct_le10": 0.501580276563587,
+     "frac_TAfrDen_gt_1000ka": 0.8450044537330544,
+     "frac_TAfrDen_gt_1200ka": 0.6681190370640778,
+     "frac_window_nested_mean": 0.5000226361025191,
+     "frac_TAfr_ge_600": 0.6346965183848223,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 155,
+     "frac_nested": 0.3032258064516129,
+     "gap_median_ka": 144.0,
+     "TAfr_median_ka": 572.2459481502456,
+     "TAfr_pct_median": 6.334060196160039,
+     "frac_TAfr_pct_le10": 0.6129032258064516,
+     "frac_TAfrDen_gt_1000ka": 0.7161290322580646,
+     "frac_TAfrDen_gt_1200ka": 0.5806451612903226,
+     "frac_window_nested_mean": 0.3073313782991202,
+     "frac_TAfr_ge_600": 0.47096774193548385
+    }
+   }
+  },
+  "P_sister450_T650_4": {
+   "spec": {
+    "name": "P_sister450_T650_4",
+    "model": "single",
+    "T_HA": 650,
+    "pulse": [
+     "S",
+     320,
+     0.04
+    ],
+    "sister_split": 450
+   },
+   "A625": {
+    "genome_window_rate": 0.08708756609543801,
+    "genome_loci_per_Gb": 6171.093537938148,
+    "share_lowest_B_quintile": 0.4439993476301303,
+    "rate_reich_loci_frozen": 0.18472
+   },
+   "fwd": {
+    "genome_window_rate": 0.0008484777691319375,
+    "genome_loci_per_Gb": 65.17173051519154,
+    "share_lowest_B_quintile": 0.47087468299275737,
+    "rate_reich_loci_frozen": 0.003485
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.00045859014494851704,
+    "genome_loci_per_Gb": 26.60221494363113,
+    "share_lowest_B_quintile": 0.5275572514565654,
+    "rate_reich_loci_frozen": 0.00247
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0011112050994372161,
+    "genome_loci_per_Gb": 368.26125115361646,
+    "share_lowest_B_quintile": 0.5645492755182061,
+    "rate_reich_loci_frozen": 0.004185
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.0005107634679068421,
+    "genome_loci_per_Gb": 259.7239463636199,
+    "share_lowest_B_quintile": 0.428458864919062,
+    "rate_reich_loci_frozen": 0.00196
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 2.175576698919055
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 435,
+     "frac_nested": 0.538919686626655,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 549.0724060763284,
+     "TAfr_pct_median": 5.559486934727928,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7773941365364833,
+     "frac_TAfrDen_gt_1200ka": 0.647191204665892,
+     "frac_window_nested_mean": 0.5830314104536889,
+     "frac_TAfr_ge_600": 0.19939441142538225
+    },
+    "fwd|reich_strata": {
+     "n_loci": 358,
+     "frac_nested": 0.41370431974857436,
+     "gap_median_ka": 13.0,
+     "TAfr_median_ka": 512.0632876279344,
+     "TAfr_pct_median": 4.271549184777692,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.6537919023264519,
+     "frac_TAfrDen_gt_1200ka": 0.565218974865714,
+     "frac_window_nested_mean": 0.44213853944722115,
+     "frac_TAfr_ge_600": 0.06743253640769167,
+     "reich_loci_covered": 140
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 16,
+     "frac_nested": 0.3125,
+     "gap_median_ka": 56.0,
+     "TAfr_median_ka": 478.8646594813387,
+     "TAfr_pct_median": 3.2673902661913474,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.625,
+     "frac_TAfrDen_gt_1200ka": 0.4375,
+     "frac_window_nested_mean": 0.3195,
+     "frac_TAfr_ge_600": 0.125
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 1621,
+     "frac_nested": 0.43956790219004616,
+     "gap_median_ka": 38.0,
+     "TAfr_median_ka": 649.8680649698783,
+     "TAfr_pct_median": 9.861116058341329,
+     "frac_TAfr_pct_le10": 0.5019057285366909,
+     "frac_TAfrDen_gt_1000ka": 0.8933750227574431,
+     "frac_TAfrDen_gt_1200ka": 0.7636260266032974,
+     "frac_window_nested_mean": 0.44147658487459807,
+     "frac_TAfr_ge_600": 0.6124185738079462
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 1527,
+     "frac_nested": 0.42100789839089303,
+     "gap_median_ka": 56.0,
+     "TAfr_median_ka": 638.9431314812589,
+     "TAfr_pct_median": 9.357005618790831,
+     "frac_TAfr_pct_le10": 0.5243943896122528,
+     "frac_TAfrDen_gt_1000ka": 0.8615959922490751,
+     "frac_TAfrDen_gt_1200ka": 0.7094845507475778,
+     "frac_window_nested_mean": 0.4221259498239558,
+     "frac_TAfr_ge_600": 0.5831385573215349,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 193,
+     "frac_nested": 0.37823834196891193,
+     "gap_median_ka": 35.0,
+     "TAfr_median_ka": 642.2178553745764,
+     "TAfr_pct_median": 9.537490734876318,
+     "frac_TAfr_pct_le10": 0.5595854922279793,
+     "frac_TAfrDen_gt_1000ka": 0.7772020725388601,
+     "frac_TAfrDen_gt_1200ka": 0.6113989637305699,
+     "frac_window_nested_mean": 0.38485072785590924,
+     "frac_TAfr_ge_600": 0.5647668393782384
+    }
+   }
+  },
+  "P_sister500_T650_4": {
+   "spec": {
+    "name": "P_sister500_T650_4",
+    "model": "single",
+    "T_HA": 650,
+    "pulse": [
+     "S",
+     320,
+     0.04
+    ],
+    "sister_split": 500
+   },
+   "A625": {
+    "genome_window_rate": 0.08252295651544489,
+    "genome_loci_per_Gb": 6235.491757297189,
+    "share_lowest_B_quintile": 0.4072025309907717,
+    "rate_reich_loci_frozen": 0.161665
+   },
+   "fwd": {
+    "genome_window_rate": 0.0005863293280975733,
+    "genome_loci_per_Gb": 43.03134217621831,
+    "share_lowest_B_quintile": 0.5896029291557444,
+    "rate_reich_loci_frozen": 0.000195
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.00035856055807893453,
+    "genome_loci_per_Gb": 17.61884511680932,
+    "share_lowest_B_quintile": 0.730087918316034,
+    "rate_reich_loci_frozen": 0.00017
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0008521021154159354,
+    "genome_loci_per_Gb": 314.2512802880874,
+    "share_lowest_B_quintile": 0.5573267422718923,
+    "rate_reich_loci_frozen": 0.001635
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.000619917030093556,
+    "genome_loci_per_Gb": 310.3982917428204,
+    "share_lowest_B_quintile": 0.5054723476661208,
+    "rate_reich_loci_frozen": 0.001805
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 1.3745421952472232
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 264,
+     "frac_nested": 0.3905057076353421,
+     "gap_median_ka": 21.0,
+     "TAfr_median_ka": 541.8836630495273,
+     "TAfr_pct_median": 4.965471915093825,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.772441026007641,
+     "frac_TAfrDen_gt_1200ka": 0.673528304782891,
+     "frac_window_nested_mean": 0.45040005066658534,
+     "frac_TAfr_ge_600": 0.13519810088920942
+    },
+    "fwd|reich_strata": {
+     "n_loci": 219,
+     "frac_nested": 0.32973672268361515,
+     "gap_median_ka": 29.0,
+     "TAfr_median_ka": 544.7490996693894,
+     "TAfr_pct_median": 5.083200512115233,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.712518515812225,
+     "frac_TAfrDen_gt_1200ka": 0.6515980591003784,
+     "frac_window_nested_mean": 0.4477656165181464,
+     "frac_TAfr_ge_600": 0.03402201735570435,
+     "reich_loci_covered": 133
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 1,
+     "frac_nested": 1.0,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 550.4767138537867,
+     "TAfr_pct_median": 5.321639085430951,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 1.0,
+     "frac_TAfrDen_gt_1200ka": 1.0,
+     "frac_window_nested_mean": 1.0,
+     "frac_TAfr_ge_600": 0.0
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 1544,
+     "frac_nested": 0.44344471675427166,
+     "gap_median_ka": 32.0,
+     "TAfr_median_ka": 657.7946170711595,
+     "TAfr_pct_median": 9.781599961998513,
+     "frac_TAfr_pct_le10": 0.515048796948492,
+     "frac_TAfrDen_gt_1000ka": 0.9112116085372203,
+     "frac_TAfrDen_gt_1200ka": 0.806158239394121,
+     "frac_window_nested_mean": 0.448156082701921,
+     "frac_TAfr_ge_600": 0.60257004556071
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 1427,
+     "frac_nested": 0.47604724216025285,
+     "gap_median_ka": 13.0,
+     "TAfr_median_ka": 662.1146159777861,
+     "TAfr_pct_median": 9.990956063046267,
+     "frac_TAfr_pct_le10": 0.5017095765862374,
+     "frac_TAfrDen_gt_1000ka": 0.8873099710556505,
+     "frac_TAfrDen_gt_1200ka": 0.7531068918248865,
+     "frac_window_nested_mean": 0.4783446794959009,
+     "frac_TAfr_ge_600": 0.5910599546136359,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 134,
+     "frac_nested": 0.3208955223880597,
+     "gap_median_ka": 69.0,
+     "TAfr_median_ka": 647.0906629502296,
+     "TAfr_pct_median": 9.318409538372444,
+     "frac_TAfr_pct_le10": 0.5373134328358209,
+     "frac_TAfrDen_gt_1000ka": 0.8507462686567164,
+     "frac_TAfrDen_gt_1200ka": 0.6865671641791045,
+     "frac_window_nested_mean": 0.3339363787124981,
+     "frac_TAfr_ge_600": 0.5597014925373134
+    }
+   }
+  },
+  "P_sister400_T650_8": {
+   "spec": {
+    "name": "P_sister400_T650_8",
+    "model": "single",
+    "T_HA": 650,
+    "pulse": [
+     "S",
+     320,
+     0.08
+    ],
+    "sister_split": 400
+   },
+   "A625": {
+    "genome_window_rate": 0.08492707641917446,
+    "genome_loci_per_Gb": 6161.822894989233,
+    "share_lowest_B_quintile": 0.4217864236950001,
+    "rate_reich_loci_frozen": 0.16553
+   },
+   "fwd": {
+    "genome_window_rate": 0.0019454640705018004,
+    "genome_loci_per_Gb": 159.03829101898265,
+    "share_lowest_B_quintile": 0.5224384556763018,
+    "rate_reich_loci_frozen": 0.00936
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.0010518256093809378,
+    "genome_loci_per_Gb": 73.94518738350735,
+    "share_lowest_B_quintile": 0.6484889832564974,
+    "rate_reich_loci_frozen": 0.00626
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0016714233365302835,
+    "genome_loci_per_Gb": 490.9546515625848,
+    "share_lowest_B_quintile": 0.573214662230981,
+    "rate_reich_loci_frozen": 0.00663
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.0006096684822931182,
+    "genome_loci_per_Gb": 309.714445992653,
+    "share_lowest_B_quintile": 0.47598920657780186,
+    "rate_reich_loci_frozen": 0.00117
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 2.741528199462822
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 985,
+     "frac_nested": 0.6761400971597914,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 542.6580660737318,
+     "TAfr_pct_median": 5.2246806608639,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7615454767332508,
+     "frac_TAfrDen_gt_1200ka": 0.6210130947822836,
+     "frac_window_nested_mean": 0.7269450742566281,
+     "frac_TAfr_ge_600": 0.14907695922508837
+    },
+    "fwd|reich_strata": {
+     "n_loci": 782,
+     "frac_nested": 0.6293420998961692,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 531.6998323059979,
+     "TAfr_pct_median": 4.829252302708962,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.6769570507263429,
+     "frac_TAfrDen_gt_1200ka": 0.4951595358322049,
+     "frac_window_nested_mean": 0.703207539799272,
+     "frac_TAfr_ge_600": 0.16433073904012183,
+     "reich_loci_covered": 141
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 30,
+     "frac_nested": 0.6666666666666666,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 560.7931890107828,
+     "TAfr_pct_median": 5.87628525542426,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.5666666666666667,
+     "frac_TAfrDen_gt_1200ka": 0.36666666666666664,
+     "frac_window_nested_mean": 0.7233413365346137,
+     "frac_TAfr_ge_600": 0.23333333333333334
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 2239,
+     "frac_nested": 0.5862720919462107,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 659.5440865415351,
+     "TAfr_pct_median": 10.147526908669764,
+     "frac_TAfr_pct_le10": 0.4894747249835011,
+     "frac_TAfrDen_gt_1000ka": 0.8771660238818503,
+     "frac_TAfrDen_gt_1200ka": 0.7711897376564398,
+     "frac_window_nested_mean": 0.5896033642836077,
+     "frac_TAfr_ge_600": 0.6323130172541052
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 2098,
+     "frac_nested": 0.6051031324075368,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 666.0774743088102,
+     "TAfr_pct_median": 10.525897730768532,
+     "frac_TAfr_pct_le10": 0.4673847484824952,
+     "frac_TAfrDen_gt_1000ka": 0.8417860116409533,
+     "frac_TAfrDen_gt_1200ka": 0.7264899954195635,
+     "frac_window_nested_mean": 0.6101758174583345,
+     "frac_TAfr_ge_600": 0.6443499301967899,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 192,
+     "frac_nested": 0.5260416666666666,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 612.8810774452372,
+     "TAfr_pct_median": 7.940288277447024,
+     "frac_TAfr_pct_le10": 0.578125,
+     "frac_TAfrDen_gt_1000ka": 0.8072916666666666,
+     "frac_TAfrDen_gt_1200ka": 0.578125,
+     "frac_window_nested_mean": 0.533609221260431,
+     "frac_TAfr_ge_600": 0.578125
+    }
+   }
+  },
+  "WA_BTA80_T650_4": {
+   "spec": {
+    "name": "WA_BTA80_T650_4",
+    "model": "single",
+    "T_HA": 650,
+    "pulse": [
+     "S",
+     320,
+     0.04
+    ],
+    "sister_split": 450,
+    "bta": [
+     0.8,
+     280
+    ]
+   },
+   "A625": {
+    "genome_window_rate": 0.0982434279148043,
+    "genome_loci_per_Gb": 6498.79037657661,
+    "share_lowest_B_quintile": 0.4078590588834222,
+    "rate_reich_loci_frozen": 0.20619
+   },
+   "fwd": {
+    "genome_window_rate": 0.0017057881688713559,
+    "genome_loci_per_Gb": 129.12714210745372,
+    "share_lowest_B_quintile": 0.5129135267117008,
+    "rate_reich_loci_frozen": 0.004855
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.0009065947956063046,
+    "genome_loci_per_Gb": 57.072257107182274,
+    "share_lowest_B_quintile": 0.6454091656106813,
+    "rate_reich_loci_frozen": 0.00418
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.0014838831182931906,
+    "genome_loci_per_Gb": 408.70324460288447,
+    "share_lowest_B_quintile": 0.5412937412306565,
+    "rate_reich_loci_frozen": 0.006045
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.0005435057273664971,
+    "genome_loci_per_Gb": 281.80597528093955,
+    "share_lowest_B_quintile": 0.409531884319022,
+    "rate_reich_loci_frozen": 0.00165
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 2.730206957492791
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 785,
+     "frac_nested": 0.8228329546035811,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 527.9284839760534,
+     "TAfr_pct_median": 5.785487495702214,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7732827706341149,
+     "frac_TAfrDen_gt_1200ka": 0.6592665465662421,
+     "frac_window_nested_mean": 0.8699123865245056,
+     "frac_TAfr_ge_600": 0.11016025769038619
+    },
+    "fwd|reich_strata": {
+     "n_loci": 585,
+     "frac_nested": 0.8803400317898331,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 532.8271872449216,
+     "TAfr_pct_median": 5.96453697001502,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.5820057124423569,
+     "frac_TAfrDen_gt_1200ka": 0.5043355431616,
+     "frac_window_nested_mean": 0.9236304327061848,
+     "frac_TAfr_ge_600": 0.08761506957895235,
+     "reich_loci_covered": 140
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 14,
+     "frac_nested": 0.5,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 453.3212510562883,
+     "TAfr_pct_median": 3.4110087312933164,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.6428571428571429,
+     "frac_TAfrDen_gt_1200ka": 0.35714285714285715,
+     "frac_window_nested_mean": 0.6710135557777341,
+     "frac_TAfr_ge_600": 0.14285714285714285
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 1928,
+     "frac_nested": 0.503934630191695,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 636.7616994937285,
+     "TAfr_pct_median": 10.376995819836782,
+     "frac_TAfr_pct_le10": 0.4772040282749659,
+     "frac_TAfrDen_gt_1000ka": 0.8907521911327476,
+     "frac_TAfrDen_gt_1200ka": 0.7568937386403133,
+     "frac_window_nested_mean": 0.5077597775567477,
+     "frac_TAfr_ge_600": 0.5841217869105415
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 1782,
+     "frac_nested": 0.5054042499651451,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 654.6804410307267,
+     "TAfr_pct_median": 11.258236776388419,
+     "frac_TAfr_pct_le10": 0.4463843610620624,
+     "frac_TAfrDen_gt_1000ka": 0.8437895501910607,
+     "frac_TAfrDen_gt_1200ka": 0.66915859158406,
+     "frac_window_nested_mean": 0.509111174571367,
+     "frac_TAfr_ge_600": 0.6129244218932224,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 160,
+     "frac_nested": 0.34375,
+     "gap_median_ka": 88.0,
+     "TAfr_median_ka": 575.7946425600493,
+     "TAfr_pct_median": 7.615077360163593,
+     "frac_TAfr_pct_le10": 0.61875,
+     "frac_TAfrDen_gt_1000ka": 0.7125,
+     "frac_TAfrDen_gt_1200ka": 0.50625,
+     "frac_window_nested_mean": 0.35544736387705766,
+     "frac_TAfr_ge_600": 0.4625
+    }
+   }
+  },
+  "WA_BTA80_T650_8": {
+   "spec": {
+    "name": "WA_BTA80_T650_8",
+    "model": "single",
+    "T_HA": 650,
+    "pulse": [
+     "S",
+     320,
+     0.08
+    ],
+    "sister_split": 450,
+    "bta": [
+     0.8,
+     280
+    ]
+   },
+   "A625": {
+    "genome_window_rate": 0.09774079613108702,
+    "genome_loci_per_Gb": 6500.207560485695,
+    "share_lowest_B_quintile": 0.4205513012766247,
+    "rate_reich_loci_frozen": 0.203345
+   },
+   "fwd": {
+    "genome_window_rate": 0.003562985107037513,
+    "genome_loci_per_Gb": 246.93300881272506,
+    "share_lowest_B_quintile": 0.5462907678502538,
+    "rate_reich_loci_frozen": 0.017295
+   },
+   "swap": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_mut": {
+    "genome_window_rate": 0.0020459998914243317,
+    "genome_loci_per_Gb": 114.58551238667414,
+    "share_lowest_B_quintile": 0.6901795885516169,
+    "rate_reich_loci_frozen": 0.01347
+   },
+   "swap_mut": {
+    "genome_window_rate": 0.0,
+    "genome_loci_per_Gb": 0.0,
+    "share_lowest_B_quintile": null,
+    "rate_reich_loci_frozen": 0.0
+   },
+   "fwd_b15_mut": {
+    "genome_window_rate": 0.002576335480718771,
+    "genome_loci_per_Gb": 540.9590850690361,
+    "share_lowest_B_quintile": 0.6113307233659975,
+    "rate_reich_loci_frozen": 0.01514
+   },
+   "swap_b15_mut": {
+    "genome_window_rate": 0.0005843588606793217,
+    "genome_loci_per_Gb": 291.6629268380956,
+    "share_lowest_B_quintile": 0.46142937369966885,
+    "rate_reich_loci_frozen": 0.00121
+   },
+   "fwd_over_swap": {
+    "raw": null,
+    "mut": null,
+    "blur15_mut": 4.4088241901966905
+   },
+   "table_profile": {
+    "fwd|genome": {
+     "n_loci": 1496,
+     "frac_nested": 0.8051179248653336,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 534.8179932116764,
+     "TAfr_pct_median": 5.971432194495215,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7378926721953661,
+     "frac_TAfrDen_gt_1200ka": 0.6049587546026184,
+     "frac_window_nested_mean": 0.8446664552420831,
+     "frac_TAfr_ge_600": 0.1719650748785429
+    },
+    "fwd|reich_strata": {
+     "n_loci": 1194,
+     "frac_nested": 0.8199056092567402,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 534.1082862884142,
+     "TAfr_pct_median": 5.971432194495215,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.678371945001226,
+     "frac_TAfrDen_gt_1200ka": 0.5168100210372538,
+     "frac_window_nested_mean": 0.8411178847020497,
+     "frac_TAfr_ge_600": 0.1603960646292594,
+     "reich_loci_covered": 137
+    },
+    "fwd|reich_cell_only": {
+     "n_loci": 41,
+     "frac_nested": 0.6829268292682927,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 476.2636321945882,
+     "TAfr_pct_median": 3.9916575161506302,
+     "frac_TAfr_pct_le10": 1.0,
+     "frac_TAfrDen_gt_1000ka": 0.7317073170731707,
+     "frac_TAfrDen_gt_1200ka": 0.6097560975609756,
+     "frac_window_nested_mean": 0.7716079125387432,
+     "frac_TAfr_ge_600": 0.04878048780487805
+    },
+    "fwd_b15_mut|genome": {
+     "n_loci": 2521,
+     "frac_nested": 0.6071916247908438,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 636.1279204582607,
+     "TAfr_pct_median": 10.318430366804805,
+     "frac_TAfr_pct_le10": 0.4888074305360885,
+     "frac_TAfrDen_gt_1000ka": 0.9077443455094911,
+     "frac_TAfrDen_gt_1200ka": 0.7872525334566135,
+     "frac_window_nested_mean": 0.6101556494398236,
+     "frac_TAfr_ge_600": 0.5842849754833253
+    },
+    "fwd_b15_mut|reich_strata": {
+     "n_loci": 2336,
+     "frac_nested": 0.608191676713298,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 644.785016915838,
+     "TAfr_pct_median": 10.653517046379916,
+     "frac_TAfr_pct_le10": 0.48420211925230194,
+     "frac_TAfrDen_gt_1000ka": 0.8789004451860823,
+     "frac_TAfrDen_gt_1200ka": 0.7293373002038681,
+     "frac_window_nested_mean": 0.611176962164407,
+     "frac_TAfr_ge_600": 0.5785659881755327,
+     "reich_loci_covered": 141
+    },
+    "fwd_b15_mut|reich_cell_only": {
+     "n_loci": 292,
+     "frac_nested": 0.6232876712328768,
+     "gap_median_ka": 0.0,
+     "TAfr_median_ka": 585.5054965845085,
+     "TAfr_pct_median": 8.033193038490076,
+     "frac_TAfr_pct_le10": 0.547945205479452,
+     "frac_TAfrDen_gt_1000ka": 0.8082191780821918,
+     "frac_TAfrDen_gt_1200ka": 0.6404109589041096,
+     "frac_window_nested_mean": 0.6270826538377908,
+     "frac_TAfr_ge_600": 0.4897260273972603
+    }
+   }
+  }
+ },
+ "note": "Loci are runs of hit grid points within 5 kb; locus node ages are means over the locus hit windows of true-tree TMRCAs (ka). Nested = rounded mean TAfr+Nea equals rounded mean TAfr (integer ka, as printed in Extended Data Table 1). Percentile = position of locus mean TAfr in the scenario genome-weighted distribution of TAfr over all grid points."
+}
