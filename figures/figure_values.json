@@ -1,0 +1,415 @@
+{
+ "fig1": {
+  "n": 4257,
+  "total_Mb": 221.14,
+  "median_kb": 40.0,
+  "mean_kb": 51.95,
+  "classes": {
+   "west_east": 3445,
+   "west_only": 781,
+   "east_only": 31
+  },
+  "blockD_rows": [
+   [
+    "1000 Genomes African",
+    171,
+    1322
+   ],
+   [
+    "HGDP African (all)",
+    28,
+    196
+   ],
+   [
+    "  HGDP Bantu Kenya",
+    7,
+    22
+   ],
+   [
+    "  HGDP Yoruba",
+    6,
+    42
+   ],
+   [
+    "  HGDP Mbuti",
+    5,
+    24
+   ],
+   [
+    "  HGDP San",
+    3,
+    12
+   ],
+   [
+    "  HGDP Biaka",
+    3,
+    38
+   ],
+   [
+    "  HGDP Mandenka",
+    3,
+    42
+   ],
+   [
+    "  HGDP Bantu S. Africa",
+    1,
+    16
+   ],
+   [
+    "European, East & South Asian",
+    0,
+    2992
+   ]
+  ]
+ },
+ "fig2": {
+  "all_scorable": {
+   "BantuEast": 0.9239,
+   "BantuSouth": 0.9671,
+   "CentralRHG": 0.9268,
+   "San": 0.8367
+  },
+  "primary": {
+   "BantuEast": 1.1697,
+   "BantuSouth": 1.2134,
+   "CentralRHG": 1.1638,
+   "San": 0.9693
+  },
+  "all_paired": {
+   "BantuEast": 0.9125,
+   "BantuSouth": 0.9929,
+   "CentralRHG": 0.879,
+   "San": 0.7872
+  },
+  "aadr_keys_available": [
+   "Mota_Ethiopia",
+   "ShumLaka_Cameroon",
+   "Later_Holocene_other_ancient",
+   "SouthernAfrican_LSA_incl_BallitoBay",
+   "EastSouthCentral_LSA_foragers",
+   "EastAfrican_pastoral_neolithic",
+   "modern_AADR_Juhoansi_San",
+   "modern_AADR_Mbuti",
+   "modern_AADR_WestAfrican",
+   "modern_AADR_BantuKenya",
+   "modern_AADR_Biaka",
+   "modern_AADR_Eurasian",
+   "archaic_or_other",
+   "all_ancient_sub_saharan_african",
+   "ancient_pre_3000BP",
+   "ancient_foragers_ShumLaka_Mota_LSA",
+   "SouthernAfrican_LSA_including_MatjesRiver",
+   "ancient_foragers_including_MatjesRiver"
+  ],
+  "ancient": {
+   "all_ancient_sub_saharan_african": 0.8411,
+   "ancient_pre_3000BP": 0.9395,
+   "ancient_foragers_ShumLaka_Mota_LSA": 1.0204,
+   "ShumLaka_Cameroon": 0.8933,
+   "Mota_Ethiopia": 0.613,
+   "EastSouthCentral_LSA_foragers": 1.0376,
+   "SouthernAfrican_LSA_incl_BallitoBay": 1.1172,
+   "EastAfrican_pastoral_neolithic": 0.6309,
+   "Later_Holocene_other_ancient": 0.8376
+  }
+ },
+ "fig3": {
+  "cold": {
+   "Frozen": 9.99843137254902,
+   "Fully shifted": 10.549019607843137,
+   "Blended": 3.84156862745098
+  },
+  "sd": {
+   "Frozen": 1.529351716447907,
+   "Fully shifted": 1.6746400221719204,
+   "Blended": 1.1872428810237803
+  },
+  "highB": {
+   "real": 0.7675,
+   "nulls": [
+    [
+     "2020-style pulse",
+     "shift10",
+     1.0108
+    ],
+    [
+     "2020-style pulse",
+     "frozen",
+     0.7459
+    ],
+    [
+     "2023-style stem",
+     "shift10",
+     0.9792
+    ],
+    [
+     "2023-style stem",
+     "frozen",
+     0.5918
+    ],
+    [
+     "split-and-rejoin",
+     "shift10",
+     1.0067
+    ],
+    [
+     "split-and-rejoin",
+     "frozen",
+     0.7288
+    ]
+   ]
+  },
+  "gene_density": {
+   "background": [
+    0.978,
+    0.982,
+    1.102,
+    1.257
+   ],
+   "matched": [
+    0.785,
+    0.714,
+    0.717,
+    0.699
+   ]
+  },
+  "deserts_constraint": [
+   [
+    "Deserts, raw",
+    0.7525,
+    null
+   ],
+   [
+    "Deserts, matched",
+    0.91535,
+    [
+     0.4732,
+     1.40113
+    ]
+   ],
+   [
+    "phastCons",
+    0.88555,
+    [
+     0.86007,
+     0.91125
+    ]
+   ],
+   [
+    "LOEUF<0.35 genes",
+    0.75488,
+    [
+     0.65415,
+     0.86851
+    ]
+   ],
+   [
+    "LOEUF<0.35 CDS",
+    0.6051,
+    [
+     0.48591,
+     0.73035
+    ]
+   ],
+   [
+    "cCREs",
+    0.91884,
+    [
+     0.8954,
+     0.94473
+    ]
+   ]
+  ]
+ },
+ "fig4": {
+  "real": 32.58426966292135,
+  "S": 23.9010989010989,
+  "R": 15.533980582524272,
+  "Ralt": 12.106135986733001,
+  "Ralt_reps": [
+   12.755102040816327,
+   6.091370558375634,
+   17.142857142857142
+  ],
+  "subsets_real": [
+   23.404255319148938,
+   47.540983606557376,
+   21.428571428571427
+  ],
+  "subsets_S": [
+   25.0,
+   29.591836734693878,
+   21.606118546845124
+  ],
+  "subsets_R": [
+   15.909090909090908,
+   20.915032679738562,
+   13.494809688581315
+  ],
+  "no_archaic": [
+   79.90124891083357,
+   80.08366950545346,
+   96.58777573529412
+  ],
+  "bulk_den_nea_real": [
+   4.005912786400591,
+   4.900221729490022
+  ],
+  "bulk_den_nea_S": [
+   1.935621858624746,
+   2.673510854454069
+  ]
+ },
+ "fig5": {
+  "unrefitted": {
+   "R_pub_shifted": 25.699047813180247,
+   "R_pub_frozen": 26.51330741024278,
+   "E_pub_shifted": 29.387755890163515,
+   "E_pub_frozen": 32.55110837481702,
+   "C_pub_shifted": 57.71814355443106,
+   "C_pub_frozen": 58.21540054717993
+  },
+  "z": {
+   "R_pub_shifted": {
+    "density_per_Gb": -5.015157836184121,
+    "span_kb_mean": -0.14280575070192345,
+    "highB_pyrho_yri": 8.091620103367138,
+    "highB_decode2019": 4.071280005995466,
+    "sharing_LWK_MKK": -23.406889667141257,
+    "inside_diversity_ratio": 1.2091108110229258,
+    "WE_double_ratio": 1.968447934887167
+   },
+   "R_pub_frozen": {
+    "density_per_Gb": -3.0527047698512018,
+    "span_kb_mean": -3.459124590053158,
+    "highB_pyrho_yri": -5.223388779655597,
+    "highB_decode2019": -2.618610493634582,
+    "sharing_LWK_MKK": -25.09426696912706,
+    "inside_diversity_ratio": 1.205151764241163,
+    "WE_double_ratio": 4.044178993958093
+   },
+   "E_pub_shifted": {
+    "density_per_Gb": -14.434932554582117,
+    "span_kb_mean": -9.843036476399558,
+    "highB_pyrho_yri": 9.145207844743691,
+    "highB_decode2019": 6.647828949895398,
+    "sharing_LWK_MKK": -20.044783525878778,
+    "inside_diversity_ratio": -5.353906776470216,
+    "WE_double_ratio": -0.31848184825770015
+   },
+   "E_pub_frozen": {
+    "density_per_Gb": -16.39738562091503,
+    "span_kb_mean": -11.197181393603069,
+    "highB_pyrho_yri": -4.269186375321646,
+    "highB_decode2019": -2.9910162504810227,
+    "sharing_LWK_MKK": -25.071640236334922,
+    "inside_diversity_ratio": -0.47041155717608607,
+    "WE_double_ratio": 3.056626960496565
+   },
+   "C_pub_shifted": {
+    "density_per_Gb": -13.628146293978586,
+    "span_kb_mean": -11.207564283194777,
+    "highB_pyrho_yri": 7.377130744460894,
+    "highB_decode2019": 5.621191753879801,
+    "sharing_LWK_MKK": -53.7894681958129,
+    "inside_diversity_ratio": 6.23609681656725,
+    "WE_double_ratio": 1.3537280927725124
+   },
+   "C_pub_frozen": {
+    "density_per_Gb": -14.391322486441387,
+    "span_kb_mean": -14.389623240631554,
+    "highB_pyrho_yri": -7.996808634870835,
+    "highB_decode2019": -3.872697899899173,
+    "sharing_LWK_MKK": -53.0116360058381,
+    "inside_diversity_ratio": 8.707057288388985,
+    "WE_double_ratio": 3.1413858322616535
+   }
+  },
+  "refitted": {
+   "C": [
+    9.083906987051693,
+    11.443636605369441,
+    19.881621027560836
+   ],
+   "R_alt": [
+    12.315190727019468,
+    12.494150040915082,
+    13.810771169337144
+   ],
+   "R": [
+    15.233045918962953,
+    14.993035160580696,
+    17.334179092604902
+   ],
+   "E": [
+    15.772956118106798,
+    12.670484811251125,
+    16.308198949230857
+   ],
+   "E_alt": [
+    18.41070257003899,
+    11.910686316824435,
+    14.753349623512214
+   ]
+  },
+  "ranks": {
+   "rho=0.5": [
+    "C",
+    "R_alt",
+    "R",
+    "E",
+    "E_alt"
+   ],
+   "rho=1.0": [
+    "C",
+    "E_alt",
+    "R_alt",
+    "E",
+    "R"
+   ],
+   "rho=0.0": [
+    "R_alt",
+    "E_alt",
+    "E",
+    "R",
+    "C"
+   ]
+  },
+  "per_map_refit": {
+   "frozen": {
+    "C": [
+     13.589,
+     13.137,
+     12.097
+    ],
+    "E": [
+     11.216,
+     10.053,
+     11.953
+    ],
+    "R": [
+     6.073,
+     5.659,
+     5.702
+    ]
+   },
+   "shifted": {
+    "C": [
+     18.883,
+     15.278,
+     16.039
+    ],
+    "E": [
+     16.998,
+     20.619,
+     16.108
+    ],
+    "R": [
+     18.451,
+     20.277,
+     17.296
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "author": "R. Taylor",
+ "rule": "Stage B2 analysis. (1) Reproduction check: replicate 0 of the stored single-stem (S) and prior-draw split-and-rejoin (R) nulls\nre-run with original seeds must reproduce the stored clean-locus and candidate counts. (2) Original (short-read parent-style) rule\nunder the refitted near-80/20 null (R-alt, 3 replicates). (3) DIRECT long-read rule applied identically to the real 4,257-interval\ncatalog and to every simulated null: Africa-only (no non-African haplotype in the scanner carrier group), >=5 derived\nDenisovan-only alleles and > 2x the Neanderthal-only count among the interval's polarized diagnostic sites (caps 12 all / 8 TV);\nmirror rule for Neanderthal-only. Author: R. Taylor. Local CPU only.",
+ "real_direct": {
+  "n_loci": 4257,
+  "n_africa_only_eligible": 3116,
+  "n_denisovan_matching": 25,
+  "n_neanderthal_matching": 32,
+  "den_matching_tv_usable": 111,
+  "den_matching_tv_den_branch_pct": 54.95495495495496,
+  "den_matching_all_den_branch_pct": 70.29702970297029,
+  "eligible_tv_den_branch_pct": 3.7938575639440906,
+  "overlap_with_20_short_read_defined": 2,
+  "n_short_read_defined_20_in_catalog": 20,
+  "den_matching_tv_den_branch_pct_ci95": [
+   44.76190476190476,
+   65.49452269170578
+  ],
+  "n_denisovan_matching_ci95": [
+   16.0,
+   35.0
+  ]
+ },
+ "n_tile_jobs": {
+  "S": 519,
+  "R": 519,
+  "Ralt": 1557
+ },
+ "reproduction_check_rep0": {
+  "S": {
+   "n_tile_jobs": 519,
+   "clean_loci": 483,
+   "stored_clean_loci": 483,
+   "den_selected": 16,
+   "stored_den_selected": 16,
+   "nea_selected": 25,
+   "stored_nea_selected": 25,
+   "exact": true
+  },
+  "R": {
+   "n_tile_jobs": 519,
+   "clean_loci": 1293,
+   "stored_clean_loci": 1293,
+   "den_selected": 6,
+   "stored_den_selected": 6,
+   "nea_selected": 7,
+   "stored_nea_selected": 7,
+   "exact": true
+  }
+ },
+ "simulations": {
+  "S": {
+   "replicates": [
+    0
+   ],
+   "0": {
+    "clean_loci": 483,
+    "original_rule": {
+     "den_selected": 16,
+     "nea_selected": 25,
+     "den_tv_den_branch_pct": 22.321428571428573,
+     "den_tv_usable": 112
+    },
+    "direct_rule": {
+     "n_loci": 483,
+     "n_africa_only_eligible": 299,
+     "n_denisovan_matching": 4,
+     "n_neanderthal_matching": 3,
+     "den_matching_tv_usable": 32,
+     "den_matching_tv_den_branch_pct": 59.375,
+     "den_matching_all_den_branch_pct": 62.5,
+     "eligible_tv_den_branch_pct": 1.5058823529411764
+    },
+    "direct_rule_tag70_africa_only": {
+     "n_loci": 483,
+     "n_africa_only_eligible": 254,
+     "n_denisovan_matching": 4,
+     "n_neanderthal_matching": 2,
+     "den_matching_tv_usable": 32,
+     "den_matching_tv_den_branch_pct": 59.375,
+     "den_matching_all_den_branch_pct": 62.5,
+     "eligible_tv_den_branch_pct": 1.7152658662092624
+    }
+   },
+   "pooled": {
+    "original_rule_den_selected": 16,
+    "original_rule_den_tv_den_branch_pct": 22.321428571428573,
+    "direct_rule": {
+     "n_loci": 483,
+     "n_africa_only_eligible": 299,
+     "n_denisovan_matching": 4,
+     "n_neanderthal_matching": 3,
+     "den_matching_tv_usable": 32,
+     "den_matching_tv_den_branch_pct": 59.375,
+     "den_matching_all_den_branch_pct": 62.5,
+     "eligible_tv_den_branch_pct": 1.5058823529411764
+    }
+   }
+  },
+  "R": {
+   "replicates": [
+    0
+   ],
+   "0": {
+    "clean_loci": 1293,
+    "original_rule": {
+     "den_selected": 6,
+     "nea_selected": 7,
+     "den_tv_den_branch_pct": 10.0,
+     "den_tv_usable": 40
+    },
+    "direct_rule": {
+     "n_loci": 1293,
+     "n_africa_only_eligible": 806,
+     "n_denisovan_matching": 0,
+     "n_neanderthal_matching": 2,
+     "den_matching_tv_usable": 0,
+     "den_matching_tv_den_branch_pct": null,
+     "den_matching_all_den_branch_pct": null,
+     "eligible_tv_den_branch_pct": 0.38294168842471715
+    },
+    "direct_rule_tag70_africa_only": {
+     "n_loci": 1293,
+     "n_africa_only_eligible": 688,
+     "n_denisovan_matching": 0,
+     "n_neanderthal_matching": 2,
+     "den_matching_tv_usable": 0,
+     "den_matching_tv_den_branch_pct": null,
+     "den_matching_all_den_branch_pct": null,
+     "eligible_tv_den_branch_pct": 0.33064682785699523
+    }
+   },
+   "pooled": {
+    "original_rule_den_selected": 6,
+    "original_rule_den_tv_den_branch_pct": 10.0,
+    "direct_rule": {
+     "n_loci": 1293,
+     "n_africa_only_eligible": 806,
+     "n_denisovan_matching": 0,
+     "n_neanderthal_matching": 2,
+     "den_matching_tv_usable": 0,
+     "den_matching_tv_den_branch_pct": null,
+     "den_matching_all_den_branch_pct": null,
+     "eligible_tv_den_branch_pct": 0.38294168842471715
+    }
+   }
+  },
+  "Ralt": {
+   "replicates": [
+    0,
+    1,
+    2
+   ],
+   "0": {
+    "clean_loci": 1304,
+    "original_rule": {
+     "den_selected": 27,
+     "nea_selected": 34,
+     "den_tv_den_branch_pct": 12.755102040816327,
+     "den_tv_usable": 196
+    },
+    "direct_rule": {
+     "n_loci": 1304,
+     "n_africa_only_eligible": 900,
+     "n_denisovan_matching": 7,
+     "n_neanderthal_matching": 8,
+     "den_matching_tv_usable": 56,
+     "den_matching_tv_den_branch_pct": 48.214285714285715,
+     "den_matching_all_den_branch_pct": 50.0,
+     "eligible_tv_den_branch_pct": 0.6784888203546646
+    },
+    "direct_rule_tag70_africa_only": {
+     "n_loci": 1304,
+     "n_africa_only_eligible": 793,
+     "n_denisovan_matching": 5,
+     "n_neanderthal_matching": 7,
+     "den_matching_tv_usable": 40,
+     "den_matching_tv_den_branch_pct": 47.5,
+     "den_matching_all_den_branch_pct": 53.333333333333336,
+     "eligible_tv_den_branch_pct": 0.5485754733675455
+    }
+   },
+   "1": {
+    "clean_loci": 1295,
+    "original_rule": {
+     "den_selected": 33,
+     "nea_selected": 40,
+     "den_tv_den_branch_pct": 6.091370558375634,
+     "den_tv_usable": 197
+    },
+    "direct_rule": {
+     "n_loci": 1295,
+     "n_africa_only_eligible": 909,
+     "n_denisovan_matching": 3,
+     "n_neanderthal_matching": 9,
+     "den_matching_tv_usable": 24,
+     "den_matching_tv_den_branch_pct": 45.833333333333336,
+     "den_matching_all_den_branch_pct": 50.0,
+     "eligible_tv_den_branch_pct": 0.7378335949764521
+    },
+    "direct_rule_tag70_africa_only": {
+     "n_loci": 1295,
+     "n_africa_only_eligible": 801,
+     "n_denisovan_matching": 3,
+     "n_neanderthal_matching": 8,
+     "den_matching_tv_usable": 24,
+     "den_matching_tv_den_branch_pct": 45.833333333333336,
+     "den_matching_all_den_branch_pct": 50.0,
+     "eligible_tv_den_branch_pct": 0.774077407740774
+    }
+   },
+   "2": {
+    "clean_loci": 1328,
+    "original_rule": {
+     "den_selected": 32,
+     "nea_selected": 34,
+     "den_tv_den_branch_pct": 17.142857142857142,
+     "den_tv_usable": 210
+    },
+    "direct_rule": {
+     "n_loci": 1328,
+     "n_africa_only_eligible": 923,
+     "n_denisovan_matching": 9,
+     "n_neanderthal_matching": 7,
+     "den_matching_tv_usable": 72,
+     "den_matching_tv_den_branch_pct": 58.333333333333336,
+     "den_matching_all_den_branch_pct": 56.48148148148148,
+     "eligible_tv_den_branch_pct": 0.9824667472793228
+    },
+    "direct_rule_tag70_africa_only": {
+     "n_loci": 1328,
+     "n_africa_only_eligible": 800,
+     "n_denisovan_matching": 8,
+     "n_neanderthal_matching": 4,
+     "den_matching_tv_usable": 64,
+     "den_matching_tv_den_branch_pct": 59.375,
+     "den_matching_all_den_branch_pct": 57.291666666666664,
+     "eligible_tv_den_branch_pct": 1.0120738636363635
+    }
+   },
+   "pooled": {
+    "original_rule_den_selected": 92,
+    "original_rule_den_tv_den_branch_pct": 12.106135986733001,
+    "direct_rule": {
+     "n_loci": 3927,
+     "n_africa_only_eligible": 2732,
+     "n_denisovan_matching": 19,
+     "n_neanderthal_matching": 24,
+     "den_matching_tv_usable": 152,
+     "den_matching_tv_den_branch_pct": 52.63157894736842,
+     "den_matching_all_den_branch_pct": 53.07017543859649,
+     "eligible_tv_den_branch_pct": 0.8011915155872836
+    }
+   }
+  }
+ },
+ "reference_values": {
+  "observed_short_read_defined_20_tv_den_branch_pct": 32.58426966292135,
+  "stored_S_3rep_den_tv_pct": 23.9010989010989,
+  "stored_R_3rep_den_tv_pct": 15.533980582524272
+ }
+}

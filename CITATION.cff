@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Recombination maps tip the balance between competing models of deep African history"
+type: software
+authors:
+  - family-names: Taylor
+    given-names: R.
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0008-3130-7327"
+version: "1.0"
+date-released: "2026-12-28"
+repository-code: "https://github.com/FloridaHurricane/african-deep-history-recombination-maps"
+url: "https://github.com/FloridaHurricane/african-deep-history-recombination-maps"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - population genetics
+  - human evolution
+  - African ancestry
+  - deeply diverged haplotypes
+  - recombination maps
+  - ascertainment bias
+  - demographic inference

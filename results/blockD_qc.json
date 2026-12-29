@@ -1,0 +1,139 @@
+{
+ "blockD_grch38": [
+  64664651,
+  64698911
+ ],
+ "blockD_hg19": [
+  66424408,
+  66458668
+ ],
+ "length_bp": 34260,
+ "recombination": {
+  "pyrho_yri_cM_per_Mb": 0.1818,
+  "pyrho_chr10_window_percentile": 25.2,
+  "pyrho_chr10_median_window_cM_per_Mb": 0.4584,
+  "decode2019_cM_per_Mb": 0.0979,
+  "decode2019_chr10_window_percentile": 28.9,
+  "decode2019_chr10_median_window_cM_per_Mb": 0.4106,
+  "n_chr10_windows_pyrho": 13374,
+  "n_chr10_windows_decode": 13256,
+  "hapmap2_cM_per_Mb_earlier_release": 0.332,
+  "hapmap2_source": "earlier release manuscript text (manuscript/paper.md, Section 3.2)"
+ },
+ "tajimas_d": {
+  "source": "checkC_blockD_selection.json",
+  "data": "UNTESTED HYPOTHESIS WORK. Tajima D from 1000 Genomes Phase 3 hg19 chr10:66.30-66.60 Mb biallelic SNPs, 10-kb windows. Non-carrier Africans = AFR haplotypes with <50% of the 145 Africa-private D markers.",
+  "blockD_exact": {
+   "AFR_all": -0.918,
+   "AFR_all_S": 558,
+   "AFR_noncarriers": -1.628,
+   "nonAFR_EUR_EAS_SAS": -1.713,
+   "AFR_YRI": -0.439,
+   "AFR_ESN": -0.2,
+   "AFR_GWD": -0.404,
+   "AFR_MSL": -0.553,
+   "AFR_LWK": 0.029
+  },
+  "AFR_all_flank_mean": -1.251,
+  "AFR_all_flank_range": [
+   -2.044,
+   0.239
+  ],
+  "n_flank_windows": 26,
+  "n_flank_windows_below_block": 21
+ },
+ "read_depth_30x": {
+  "source": "stageX_30x_depth.json",
+  "n_homD": 8,
+  "n_noD": 9,
+  "tract_over_flank_depth_homD_mean": 0.996,
+  "homD_sd": 0.018,
+  "tract_over_flank_depth_noD_mean": 1.0,
+  "noD_sd": 0.027,
+  "mann_whitney_p": 0.48,
+  "mean_flank_depth_homD_x": 31.9,
+  "mean_flank_depth_noD_x": 31.9,
+  "mean_mapq_tract_homD": 59.94,
+  "mean_mapq_tract_noD": 59.94,
+  "mean_mapq_p": 0.61
+ },
+ "hgdp_carrier_site_qc": {
+  "source": "hgdp_carrier_site_qc.json",
+  "n_carriers_audited": 2,
+  "mean_GQ_carriers": 75.9,
+  "pass_frac_sites": 0.985,
+  "missing_frac_carriers": 0.041,
+  "missing_frac_noncarriers": 0.025,
+  "dp_ratio_bin_range": [
+   0.774,
+   1.129
+  ],
+  "segdup_frac": 0.0,
+  "simple_repeat_frac": 0.0047
+ },
+ "human_chimp_divergence": {
+  "source": "mut_local_divergence.json",
+  "blockD_d_HC": 0.00974,
+  "blockD_aligned_bp": 34091,
+  "flanks_100kb_d_HC": 0.01277,
+  "flanks_1Mb_d_HC": 0.01266
+ },
+ "carriers": {
+  "rows": [
+   [
+    "1000 Genomes African",
+    171,
+    1322
+   ],
+   [
+    "HGDP African (all)",
+    28,
+    196
+   ],
+   [
+    "  HGDP Bantu Kenya",
+    7,
+    22
+   ],
+   [
+    "  HGDP Yoruba",
+    6,
+    42
+   ],
+   [
+    "  HGDP Mbuti",
+    5,
+    24
+   ],
+   [
+    "  HGDP San",
+    3,
+    12
+   ],
+   [
+    "  HGDP Biaka",
+    3,
+    38
+   ],
+   [
+    "  HGDP Mandenka",
+    3,
+    42
+   ],
+   [
+    "  HGDP Bantu S. Africa",
+    1,
+    16
+   ],
+   [
+    "European, East & South Asian",
+    0,
+    2992
+   ]
+  ],
+  "middle_eastern_hgdp": [
+   11,
+   312
+  ]
+ }
+}
